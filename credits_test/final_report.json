@@ -1,0 +1,100 @@
+{
+ "group_baseline": {
+  "n_qualified": 81,
+  "n_scoreable": 81,
+  "coverage": 1.0,
+  "n_decided": 65,
+  "accuracy": 0.5,
+  "n_pred_tie": 65,
+  "n_ref_uncertain": 16,
+  "correct_per_100_qualified": 40.123456790123456
+ },
+ "plain": {
+  "n_qualified": 81,
+  "n_scoreable": 81,
+  "coverage": 1.0,
+  "n_decided": 65,
+  "accuracy": 0.5230769230769231,
+  "n_pred_tie": 58,
+  "n_ref_uncertain": 16,
+  "correct_per_100_qualified": 41.9753086419753
+ },
+ "plain_post": {
+  "n_qualified": 81,
+  "n_scoreable": 81,
+  "coverage": 1.0,
+  "n_decided": 65,
+  "accuracy": 0.49230769230769234,
+  "n_pred_tie": 58,
+  "n_ref_uncertain": 16,
+  "correct_per_100_qualified": 39.50617283950617
+ },
+ "struct": {
+  "n_qualified": 81,
+  "n_scoreable": 81,
+  "coverage": 1.0,
+  "n_decided": 65,
+  "accuracy": 0.47692307692307695,
+  "n_pred_tie": 46,
+  "n_ref_uncertain": 16,
+  "correct_per_100_qualified": 38.2716049382716
+ },
+ "struct_no_pre": {
+  "n_qualified": 81,
+  "n_scoreable": 81,
+  "coverage": 1.0,
+  "n_decided": 65,
+  "accuracy": 0.47692307692307695,
+  "n_pred_tie": 46,
+  "n_ref_uncertain": 16,
+  "correct_per_100_qualified": 38.2716049382716
+ },
+ "struct_no_change": {
+  "n_qualified": 81,
+  "n_scoreable": 81,
+  "coverage": 1.0,
+  "n_decided": 65,
+  "accuracy": 0.47692307692307695,
+  "n_pred_tie": 46,
+  "n_ref_uncertain": 16,
+  "correct_per_100_qualified": 38.2716049382716
+ },
+ "plain_excl": {
+  "n_qualified": 81,
+  "n_scoreable": 81,
+  "coverage": 1.0,
+  "n_decided": 65,
+  "accuracy": 0.46923076923076923,
+  "n_pred_tie": 47,
+  "n_ref_uncertain": 16,
+  "correct_per_100_qualified": 37.65432098765432
+ },
+ "struct_excl": {
+  "n_qualified": 81,
+  "n_scoreable": 81,
+  "coverage": 1.0,
+  "n_decided": 65,
+  "accuracy": 0.45384615384615384,
+  "n_pred_tie": 45,
+  "n_ref_uncertain": 16,
+  "correct_per_100_qualified": 36.41975308641975
+ },
+ "_display": {
+  "group_baseline": "current-group baseline (GRPO terminal signal, tie)",
+  "plain": "plain retrieval (TF-IDF)",
+  "plain_post": "plain + post-action text (ablation)",
+  "struct": "structured retrieval",
+  "struct_no_pre": "structured w/o preconditions (ablation)",
+  "struct_no_change": "structured w/o state change (ablation)",
+  "plain_excl": "plain, same-game history excluded (ablation)",
+  "struct_excl": "structured, same-game history excluded (ablation)"
+ },
+ "bootstrap_struct_minus_plain": {
+  "n_resamples_with_data": 2000,
+  "ci95": [
+   -0.12068965517241381,
+   0.021428571428571463
+  ],
+  "median": -0.04477611940298509
+ }
+}

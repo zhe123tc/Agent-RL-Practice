@@ -1,0 +1,9 @@
+method,n_qualified,n_scoreable,coverage,accuracy_decided,n_pred_tie,n_ref_uncertain,correct_per_100_qualified
+group_baseline,81,81,1.000,0.500,65,16,40.12
+plain,81,81,1.000,0.523,58,16,41.98
+plain_post,81,81,1.000,0.492,58,16,39.51
+struct,81,81,1.000,0.477,46,16,38.27
+struct_no_pre,81,81,1.000,0.477,46,16,38.27
+struct_no_change,81,81,1.000,0.477,46,16,38.27
+plain_excl,81,81,1.000,0.469,47,16,37.65
+struct_excl,81,81,1.000,0.454,45,16,36.42
