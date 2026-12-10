@@ -1,0 +1,129 @@
+episode_id,task_id,task,task_type,success,episode_reward,n_steps,failure_mode,loop_ratio
+2788ba9a-09eb-41ea-a362-e4dd7130c6b7,0,put a clean soapbar in drawer,clean,True,10.0,7,,0.143
+2788ba9a-09eb-41ea-a362-e4dd7130c6b7,1,put a clean soapbar in drawer,clean,True,10.0,3,,0.333
+2788ba9a-09eb-41ea-a362-e4dd7130c6b7,2,put a clean soapbar in drawer,clean,True,10.0,4,,0.25
+2788ba9a-09eb-41ea-a362-e4dd7130c6b7,3,put a clean soapbar in drawer,clean,True,10.0,4,,0.25
+2788ba9a-09eb-41ea-a362-e4dd7130c6b7,4,put a clean soapbar in drawer,clean,True,10.0,7,,0.143
+2788ba9a-09eb-41ea-a362-e4dd7130c6b7,5,put a clean soapbar in drawer,clean,True,10.0,5,,0.2
+2788ba9a-09eb-41ea-a362-e4dd7130c6b7,6,put a clean soapbar in drawer,clean,True,10.0,11,,0.182
+2788ba9a-09eb-41ea-a362-e4dd7130c6b7,7,put a clean soapbar in drawer,clean,True,10.0,8,,0.25
+3da1f2e7-c88c-499d-9a0b-ae0eb9263cb6,8,cool some bread and put it in countertop,cool,True,10.0,8,,0.25
+3da1f2e7-c88c-499d-9a0b-ae0eb9263cb6,9,cool some bread and put it in countertop,cool,True,10.0,4,,0.25
+3da1f2e7-c88c-499d-9a0b-ae0eb9263cb6,10,cool some bread and put it in countertop,cool,True,10.0,6,,0.167
+3da1f2e7-c88c-499d-9a0b-ae0eb9263cb6,11,cool some bread and put it in countertop,cool,True,10.0,19,,0.211
+3da1f2e7-c88c-499d-9a0b-ae0eb9263cb6,12,cool some bread and put it in countertop,cool,True,10.0,9,,0.222
+3da1f2e7-c88c-499d-9a0b-ae0eb9263cb6,13,cool some bread and put it in countertop,cool,True,10.0,5,,0.2
+3da1f2e7-c88c-499d-9a0b-ae0eb9263cb6,14,cool some bread and put it in countertop,cool,True,10.0,26,,0.269
+3da1f2e7-c88c-499d-9a0b-ae0eb9263cb6,15,cool some bread and put it in countertop,cool,True,10.0,4,,0.25
+e092c2c5-2918-48e3-b775-2f933d69e1c8,16,put a hot egg in fridge,heat,False,0.0,50,semantic: 未尝试用微波炉,0.26
+bc1d73d6-eb3d-43bb-84ec-68662a1e8c4d,17,heat some mug and put it in cabinet,heat,True,10.0,6,,0.167
+bc1d73d6-eb3d-43bb-84ec-68662a1e8c4d,18,heat some mug and put it in cabinet,heat,True,10.0,9,,0.222
+bc1d73d6-eb3d-43bb-84ec-68662a1e8c4d,19,heat some mug and put it in cabinet,heat,True,10.0,7,,0.143
+bc1d73d6-eb3d-43bb-84ec-68662a1e8c4d,20,heat some mug and put it in cabinet,heat,True,10.0,4,,0.25
+bc1d73d6-eb3d-43bb-84ec-68662a1e8c4d,21,heat some mug and put it in cabinet,heat,True,10.0,8,,0.25
+bc1d73d6-eb3d-43bb-84ec-68662a1e8c4d,22,heat some mug and put it in cabinet,heat,True,10.0,5,,0.2
+bc1d73d6-eb3d-43bb-84ec-68662a1e8c4d,23,heat some mug and put it in cabinet,heat,True,10.0,5,,0.2
+bc1d73d6-eb3d-43bb-84ec-68662a1e8c4d,24,heat some mug and put it in cabinet,heat,True,10.0,45,,0.244
+e092c2c5-2918-48e3-b775-2f933d69e1c8,25,put a hot egg in fridge,heat,True,10.0,9,,0.222
+e092c2c5-2918-48e3-b775-2f933d69e1c8,26,put a hot egg in fridge,heat,True,10.0,13,,0.231
+e092c2c5-2918-48e3-b775-2f933d69e1c8,27,put a hot egg in fridge,heat,True,10.0,29,,0.241
+e092c2c5-2918-48e3-b775-2f933d69e1c8,28,put a hot egg in fridge,heat,True,10.0,4,,0.25
+e092c2c5-2918-48e3-b775-2f933d69e1c8,29,put a hot egg in fridge,heat,True,10.0,4,,0.25
+e092c2c5-2918-48e3-b775-2f933d69e1c8,30,put a hot egg in fridge,heat,True,10.0,13,,0.231
+e092c2c5-2918-48e3-b775-2f933d69e1c8,31,put a hot egg in fridge,heat,True,10.0,13,,0.231
+2d2028da-ca35-4e9d-9cd1-58b5d22fa553,32,examine the bowl with the desklamp,light,False,0.0,50,semantic: 未尝试开台灯,0.26
+7a31cb75-c582-4c2b-a472-a09bdd1df58b,33,look at pillow under the desklamp,light,False,0.0,50,semantic: 未尝试开台灯,0.26
+7a31cb75-c582-4c2b-a472-a09bdd1df58b,34,look at pillow under the desklamp,light,False,0.0,50,semantic: 未尝试开台灯,0.22
+7a31cb75-c582-4c2b-a472-a09bdd1df58b,35,look at pillow under the desklamp,light,False,0.0,50,semantic: 未尝试开台灯,0.3
+7a31cb75-c582-4c2b-a472-a09bdd1df58b,36,look at pillow under the desklamp,light,False,0.0,50,semantic: 未尝试开台灯,0.26
+2d2028da-ca35-4e9d-9cd1-58b5d22fa553,37,examine the bowl with the desklamp,light,True,10.0,3,,0.333
+2d2028da-ca35-4e9d-9cd1-58b5d22fa553,38,examine the bowl with the desklamp,light,True,10.0,15,,0.2
+2d2028da-ca35-4e9d-9cd1-58b5d22fa553,39,examine the bowl with the desklamp,light,True,10.0,10,,0.2
+2d2028da-ca35-4e9d-9cd1-58b5d22fa553,40,examine the bowl with the desklamp,light,True,10.0,38,,0.158
+2d2028da-ca35-4e9d-9cd1-58b5d22fa553,41,examine the bowl with the desklamp,light,True,10.0,10,,0.3
+2d2028da-ca35-4e9d-9cd1-58b5d22fa553,42,examine the bowl with the desklamp,light,True,10.0,7,,0.143
+2d2028da-ca35-4e9d-9cd1-58b5d22fa553,43,examine the bowl with the desklamp,light,True,10.0,7,,0.143
+7a31cb75-c582-4c2b-a472-a09bdd1df58b,44,look at pillow under the desklamp,light,True,10.0,5,,0.2
+7a31cb75-c582-4c2b-a472-a09bdd1df58b,45,look at pillow under the desklamp,light,True,10.0,3,,0.333
+7a31cb75-c582-4c2b-a472-a09bdd1df58b,46,look at pillow under the desklamp,light,True,10.0,6,,0.333
+7a31cb75-c582-4c2b-a472-a09bdd1df58b,47,look at pillow under the desklamp,light,True,10.0,6,,0.333
+83a17959-d301-47f8-8ac7-eedcbe82c53c,48,look at vase under the desklamp,light,True,10.0,3,,0.333
+83a17959-d301-47f8-8ac7-eedcbe82c53c,49,look at vase under the desklamp,light,True,10.0,8,,0.25
+83a17959-d301-47f8-8ac7-eedcbe82c53c,50,look at vase under the desklamp,light,True,10.0,8,,0.125
+83a17959-d301-47f8-8ac7-eedcbe82c53c,51,look at vase under the desklamp,light,True,10.0,13,,0.231
+83a17959-d301-47f8-8ac7-eedcbe82c53c,52,look at vase under the desklamp,light,True,10.0,8,,0.25
+83a17959-d301-47f8-8ac7-eedcbe82c53c,53,look at vase under the desklamp,light,True,10.0,4,,0.25
+83a17959-d301-47f8-8ac7-eedcbe82c53c,54,look at vase under the desklamp,light,True,10.0,25,,0.2
+83a17959-d301-47f8-8ac7-eedcbe82c53c,55,look at vase under the desklamp,light,True,10.0,8,,0.25
+2bf14f6a-3d1b-40ca-a023-6097e41726be,56,put some remotecontrol on sofa,pick_place,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.22
+7555573d-8a2c-4766-b7b6-6e9bfd959490,57,put a toiletpaper in toiletpaperhanger,pick_place,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.28
+bcce18cc-89f6-4fc3-8a27-dafdc6ab876e,58,put some watch on sidetable,pick_place,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.22
+bcce18cc-89f6-4fc3-8a27-dafdc6ab876e,59,put some watch on sidetable,pick_place,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.24
+0f4d9e96-3c60-47d1-b38b-d27ed7a431cf,60,put a candle in toilet,pick_place,True,10.0,4,,0.25
+0f4d9e96-3c60-47d1-b38b-d27ed7a431cf,61,put a candle in toilet,pick_place,True,10.0,4,,0.25
+0f4d9e96-3c60-47d1-b38b-d27ed7a431cf,62,put a candle in toilet,pick_place,True,10.0,6,,0.333
+0f4d9e96-3c60-47d1-b38b-d27ed7a431cf,63,put a candle in toilet,pick_place,True,10.0,22,,0.273
+0f4d9e96-3c60-47d1-b38b-d27ed7a431cf,64,put a candle in toilet,pick_place,True,10.0,8,,0.25
+0f4d9e96-3c60-47d1-b38b-d27ed7a431cf,65,put a candle in toilet,pick_place,True,10.0,6,,0.333
+0f4d9e96-3c60-47d1-b38b-d27ed7a431cf,66,put a candle in toilet,pick_place,True,10.0,7,,0.286
+0f4d9e96-3c60-47d1-b38b-d27ed7a431cf,67,put a candle in toilet,pick_place,True,10.0,8,,0.25
+15a803f3-719f-4e19-bab6-a0f28995f063,68,put a cellphone in armchair,pick_place,True,10.0,6,,0.167
+15a803f3-719f-4e19-bab6-a0f28995f063,69,put a cellphone in armchair,pick_place,True,10.0,4,,0.25
+15a803f3-719f-4e19-bab6-a0f28995f063,70,put a cellphone in armchair,pick_place,True,10.0,6,,0.333
+15a803f3-719f-4e19-bab6-a0f28995f063,71,put a cellphone in armchair,pick_place,True,10.0,14,,0.214
+15a803f3-719f-4e19-bab6-a0f28995f063,72,put a cellphone in armchair,pick_place,True,10.0,9,,0.222
+15a803f3-719f-4e19-bab6-a0f28995f063,73,put a cellphone in armchair,pick_place,True,10.0,4,,0.25
+15a803f3-719f-4e19-bab6-a0f28995f063,74,put a cellphone in armchair,pick_place,True,10.0,14,,0.214
+15a803f3-719f-4e19-bab6-a0f28995f063,75,put a cellphone in armchair,pick_place,True,10.0,4,,0.25
+2bf14f6a-3d1b-40ca-a023-6097e41726be,76,put some remotecontrol on sofa,pick_place,True,10.0,4,,0.25
+2bf14f6a-3d1b-40ca-a023-6097e41726be,77,put some remotecontrol on sofa,pick_place,True,10.0,3,,0.333
+2bf14f6a-3d1b-40ca-a023-6097e41726be,78,put some remotecontrol on sofa,pick_place,True,10.0,6,,0.333
+2bf14f6a-3d1b-40ca-a023-6097e41726be,79,put some remotecontrol on sofa,pick_place,True,10.0,7,,0.286
+2bf14f6a-3d1b-40ca-a023-6097e41726be,80,put some remotecontrol on sofa,pick_place,True,10.0,4,,0.25
+2bf14f6a-3d1b-40ca-a023-6097e41726be,81,put some remotecontrol on sofa,pick_place,True,10.0,4,,0.25
+2bf14f6a-3d1b-40ca-a023-6097e41726be,82,put some remotecontrol on sofa,pick_place,True,10.0,13,,0.231
+2ffed72e-09b6-4004-bff6-3b1a3d670de7,83,put a cellphone in armchair,pick_place,True,10.0,10,,0.2
+2ffed72e-09b6-4004-bff6-3b1a3d670de7,84,put a cellphone in armchair,pick_place,True,10.0,9,,0.222
+2ffed72e-09b6-4004-bff6-3b1a3d670de7,85,put a cellphone in armchair,pick_place,True,10.0,7,,0.143
+2ffed72e-09b6-4004-bff6-3b1a3d670de7,86,put a cellphone in armchair,pick_place,True,10.0,16,,0.25
+2ffed72e-09b6-4004-bff6-3b1a3d670de7,87,put a cellphone in armchair,pick_place,True,10.0,7,,0.286
+2ffed72e-09b6-4004-bff6-3b1a3d670de7,88,put a cellphone in armchair,pick_place,True,10.0,14,,0.214
+2ffed72e-09b6-4004-bff6-3b1a3d670de7,89,put a cellphone in armchair,pick_place,True,10.0,6,,0.333
+2ffed72e-09b6-4004-bff6-3b1a3d670de7,90,put a cellphone in armchair,pick_place,True,10.0,6,,0.333
+7555573d-8a2c-4766-b7b6-6e9bfd959490,91,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,8,,0.25
+7555573d-8a2c-4766-b7b6-6e9bfd959490,92,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,6,,0.333
+7555573d-8a2c-4766-b7b6-6e9bfd959490,93,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,4,,0.25
+7555573d-8a2c-4766-b7b6-6e9bfd959490,94,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,8,,0.25
+7555573d-8a2c-4766-b7b6-6e9bfd959490,95,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,7,,0.143
+7555573d-8a2c-4766-b7b6-6e9bfd959490,96,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,6,,0.333
+7555573d-8a2c-4766-b7b6-6e9bfd959490,97,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,5,,0.2
+85ac5a6e-a29a-4388-91dd-429b76c48249,98,put some winebottle on shelf,pick_place,True,10.0,4,,0.25
+85ac5a6e-a29a-4388-91dd-429b76c48249,99,put some winebottle on shelf,pick_place,True,10.0,13,,0.231
+85ac5a6e-a29a-4388-91dd-429b76c48249,100,put some winebottle on shelf,pick_place,True,10.0,11,,0.182
+85ac5a6e-a29a-4388-91dd-429b76c48249,101,put some winebottle on shelf,pick_place,True,10.0,4,,0.25
+85ac5a6e-a29a-4388-91dd-429b76c48249,102,put some winebottle on shelf,pick_place,True,10.0,26,,0.192
+85ac5a6e-a29a-4388-91dd-429b76c48249,103,put some winebottle on shelf,pick_place,True,10.0,8,,0.125
+85ac5a6e-a29a-4388-91dd-429b76c48249,104,put some winebottle on shelf,pick_place,True,10.0,10,,0.2
+85ac5a6e-a29a-4388-91dd-429b76c48249,105,put some winebottle on shelf,pick_place,True,10.0,24,,0.25
+bcce18cc-89f6-4fc3-8a27-dafdc6ab876e,106,put some watch on sidetable,pick_place,True,10.0,4,,0.25
+bcce18cc-89f6-4fc3-8a27-dafdc6ab876e,107,put some watch on sidetable,pick_place,True,10.0,6,,0.167
+bcce18cc-89f6-4fc3-8a27-dafdc6ab876e,108,put some watch on sidetable,pick_place,True,10.0,3,,0.333
+bcce18cc-89f6-4fc3-8a27-dafdc6ab876e,109,put some watch on sidetable,pick_place,True,10.0,8,,0.25
+bcce18cc-89f6-4fc3-8a27-dafdc6ab876e,110,put some watch on sidetable,pick_place,True,10.0,8,,0.25
+bcce18cc-89f6-4fc3-8a27-dafdc6ab876e,111,put some watch on sidetable,pick_place,True,10.0,6,,0.167
+fcc9a85b-6a9a-4ce5-9a32-01ded31f501e,112,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,27,,0.259
+fcc9a85b-6a9a-4ce5-9a32-01ded31f501e,113,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,9,,0.222
+fcc9a85b-6a9a-4ce5-9a32-01ded31f501e,114,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,7,,0.143
+fcc9a85b-6a9a-4ce5-9a32-01ded31f501e,115,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,6,,0.167
+fcc9a85b-6a9a-4ce5-9a32-01ded31f501e,116,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,7,,0.286
+fcc9a85b-6a9a-4ce5-9a32-01ded31f501e,117,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,6,,0.167
+fcc9a85b-6a9a-4ce5-9a32-01ded31f501e,118,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,9,,0.222
+fcc9a85b-6a9a-4ce5-9a32-01ded31f501e,119,put a toiletpaper in toiletpaperhanger,pick_place,True,10.0,10,,0.2
+57549597-8ad8-43a1-b7ee-7357152b7091,120,put two toiletpaper in drawer,two_obj,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.28
+57549597-8ad8-43a1-b7ee-7357152b7091,121,put two toiletpaper in drawer,two_obj,True,10.0,10,,0.2
+57549597-8ad8-43a1-b7ee-7357152b7091,122,put two toiletpaper in drawer,two_obj,True,10.0,10,,0.2
+57549597-8ad8-43a1-b7ee-7357152b7091,123,put two toiletpaper in drawer,two_obj,True,10.0,9,,0.222
+57549597-8ad8-43a1-b7ee-7357152b7091,124,put two toiletpaper in drawer,two_obj,True,10.0,7,,0.143
+57549597-8ad8-43a1-b7ee-7357152b7091,125,put two toiletpaper in drawer,two_obj,True,10.0,11,,0.182
+57549597-8ad8-43a1-b7ee-7357152b7091,126,put two toiletpaper in drawer,two_obj,True,10.0,3,,0.333
+57549597-8ad8-43a1-b7ee-7357152b7091,127,put two toiletpaper in drawer,two_obj,True,10.0,8,,0.125

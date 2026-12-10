@@ -1,0 +1,129 @@
+episode_id,task_id,task,task_type,success,episode_reward,n_steps,failure_mode,loop_ratio
+762c8c81-569e-4525-a7bc-5d102abe885c,0,put a clean soapbar in toilet,clean,False,0.0,50,semantic: 未尝试用水槽,0.24
+4e743bf5-b5e4-487d-9394-9de700c1d3ea,1,put a clean ladle in countertop,clean,True,10.0,46,,0.217
+4e743bf5-b5e4-487d-9394-9de700c1d3ea,2,put a clean ladle in countertop,clean,True,10.0,6,,0.333
+4e743bf5-b5e4-487d-9394-9de700c1d3ea,3,put a clean ladle in countertop,clean,True,10.0,4,,0.25
+4e743bf5-b5e4-487d-9394-9de700c1d3ea,4,put a clean ladle in countertop,clean,True,10.0,8,,0.25
+4e743bf5-b5e4-487d-9394-9de700c1d3ea,5,put a clean ladle in countertop,clean,True,10.0,7,,0.143
+4e743bf5-b5e4-487d-9394-9de700c1d3ea,6,put a clean ladle in countertop,clean,True,10.0,6,,0.333
+4e743bf5-b5e4-487d-9394-9de700c1d3ea,7,put a clean ladle in countertop,clean,True,10.0,5,,0.2
+4e743bf5-b5e4-487d-9394-9de700c1d3ea,8,put a clean ladle in countertop,clean,True,10.0,4,,0.25
+545885d6-fe65-4674-9178-68d347a08ab3,9,put a clean lettuce in countertop,clean,True,10.0,6,,0.167
+545885d6-fe65-4674-9178-68d347a08ab3,10,put a clean lettuce in countertop,clean,True,10.0,3,,0.333
+545885d6-fe65-4674-9178-68d347a08ab3,11,put a clean lettuce in countertop,clean,True,10.0,8,,0.25
+545885d6-fe65-4674-9178-68d347a08ab3,12,put a clean lettuce in countertop,clean,True,10.0,13,,0.231
+545885d6-fe65-4674-9178-68d347a08ab3,13,put a clean lettuce in countertop,clean,True,10.0,8,,0.25
+545885d6-fe65-4674-9178-68d347a08ab3,14,put a clean lettuce in countertop,clean,True,10.0,9,,0.111
+545885d6-fe65-4674-9178-68d347a08ab3,15,put a clean lettuce in countertop,clean,True,10.0,6,,0.167
+545885d6-fe65-4674-9178-68d347a08ab3,16,put a clean lettuce in countertop,clean,True,10.0,8,,0.125
+762c8c81-569e-4525-a7bc-5d102abe885c,17,put a clean soapbar in toilet,clean,True,10.0,6,,0.167
+762c8c81-569e-4525-a7bc-5d102abe885c,18,put a clean soapbar in toilet,clean,True,10.0,21,,0.143
+762c8c81-569e-4525-a7bc-5d102abe885c,19,put a clean soapbar in toilet,clean,True,10.0,14,,0.143
+762c8c81-569e-4525-a7bc-5d102abe885c,20,put a clean soapbar in toilet,clean,True,10.0,10,,0.2
+762c8c81-569e-4525-a7bc-5d102abe885c,21,put a clean soapbar in toilet,clean,True,10.0,7,,0.143
+762c8c81-569e-4525-a7bc-5d102abe885c,22,put a clean soapbar in toilet,clean,True,10.0,7,,0.143
+762c8c81-569e-4525-a7bc-5d102abe885c,23,put a clean soapbar in toilet,clean,True,10.0,6,,0.167
+efb0dcba-7528-4042-b698-c5f447064918,24,put a clean ladle in countertop,clean,True,10.0,24,,0.208
+efb0dcba-7528-4042-b698-c5f447064918,25,put a clean ladle in countertop,clean,True,10.0,8,,0.125
+efb0dcba-7528-4042-b698-c5f447064918,26,put a clean ladle in countertop,clean,True,10.0,6,,0.167
+efb0dcba-7528-4042-b698-c5f447064918,27,put a clean ladle in countertop,clean,True,10.0,8,,0.25
+efb0dcba-7528-4042-b698-c5f447064918,28,put a clean ladle in countertop,clean,True,10.0,6,,0.167
+efb0dcba-7528-4042-b698-c5f447064918,29,put a clean ladle in countertop,clean,True,10.0,8,,0.125
+efb0dcba-7528-4042-b698-c5f447064918,30,put a clean ladle in countertop,clean,True,10.0,11,,0.182
+efb0dcba-7528-4042-b698-c5f447064918,31,put a clean ladle in countertop,clean,True,10.0,10,,0.2
+af93bf28-8fce-4403-b6f1-7e112194a949,32,put a cool mug in coffeemachine,cool,False,0.0,50,semantic: 未尝试用冰箱(找现成凉物/其他歧义),0.22
+af93bf28-8fce-4403-b6f1-7e112194a949,33,put a cool mug in coffeemachine,cool,True,10.0,6,,0.167
+af93bf28-8fce-4403-b6f1-7e112194a949,34,put a cool mug in coffeemachine,cool,True,10.0,7,,0.143
+af93bf28-8fce-4403-b6f1-7e112194a949,35,put a cool mug in coffeemachine,cool,True,10.0,4,,0.25
+af93bf28-8fce-4403-b6f1-7e112194a949,36,put a cool mug in coffeemachine,cool,True,10.0,4,,0.25
+af93bf28-8fce-4403-b6f1-7e112194a949,37,put a cool mug in coffeemachine,cool,True,10.0,7,,0.143
+af93bf28-8fce-4403-b6f1-7e112194a949,38,put a cool mug in coffeemachine,cool,True,10.0,11,,0.182
+af93bf28-8fce-4403-b6f1-7e112194a949,39,put a cool mug in coffeemachine,cool,True,10.0,4,,0.25
+c8379ca1-ab53-4b50-a201-f4aed136a8af,40,put a cool cup in sidetable,cool,True,10.0,8,,0.125
+c8379ca1-ab53-4b50-a201-f4aed136a8af,41,put a cool cup in sidetable,cool,True,10.0,8,,0.125
+c8379ca1-ab53-4b50-a201-f4aed136a8af,42,put a cool cup in sidetable,cool,True,10.0,9,,0.222
+c8379ca1-ab53-4b50-a201-f4aed136a8af,43,put a cool cup in sidetable,cool,True,10.0,7,,0.143
+c8379ca1-ab53-4b50-a201-f4aed136a8af,44,put a cool cup in sidetable,cool,True,10.0,8,,0.125
+c8379ca1-ab53-4b50-a201-f4aed136a8af,45,put a cool cup in sidetable,cool,True,10.0,3,,0.333
+c8379ca1-ab53-4b50-a201-f4aed136a8af,46,put a cool cup in sidetable,cool,True,10.0,8,,0.125
+c8379ca1-ab53-4b50-a201-f4aed136a8af,47,put a cool cup in sidetable,cool,True,10.0,4,,0.25
+de31040d-642b-454b-bf16-f148d79ba17c,48,put a cool egg in microwave,cool,True,10.0,7,,0.143
+de31040d-642b-454b-bf16-f148d79ba17c,49,put a cool egg in microwave,cool,True,10.0,9,,0.222
+de31040d-642b-454b-bf16-f148d79ba17c,50,put a cool egg in microwave,cool,True,10.0,4,,0.25
+de31040d-642b-454b-bf16-f148d79ba17c,51,put a cool egg in microwave,cool,True,10.0,8,,0.125
+de31040d-642b-454b-bf16-f148d79ba17c,52,put a cool egg in microwave,cool,True,10.0,8,,0.125
+de31040d-642b-454b-bf16-f148d79ba17c,53,put a cool egg in microwave,cool,True,10.0,13,,0.231
+de31040d-642b-454b-bf16-f148d79ba17c,54,put a cool egg in microwave,cool,True,10.0,8,,0.25
+de31040d-642b-454b-bf16-f148d79ba17c,55,put a cool egg in microwave,cool,True,10.0,9,,0.222
+8f0ad567-d0e5-4d5b-abbb-1a1b5e733a02,56,look at laptop under the desklamp,light,True,10.0,3,,0.333
+8f0ad567-d0e5-4d5b-abbb-1a1b5e733a02,57,look at laptop under the desklamp,light,True,10.0,4,,0.25
+8f0ad567-d0e5-4d5b-abbb-1a1b5e733a02,58,look at laptop under the desklamp,light,True,10.0,4,,0.25
+8f0ad567-d0e5-4d5b-abbb-1a1b5e733a02,59,look at laptop under the desklamp,light,True,10.0,7,,0.143
+8f0ad567-d0e5-4d5b-abbb-1a1b5e733a02,60,look at laptop under the desklamp,light,True,10.0,6,,0.167
+8f0ad567-d0e5-4d5b-abbb-1a1b5e733a02,61,look at laptop under the desklamp,light,True,10.0,8,,0.125
+8f0ad567-d0e5-4d5b-abbb-1a1b5e733a02,62,look at laptop under the desklamp,light,True,10.0,20,,0.15
+8f0ad567-d0e5-4d5b-abbb-1a1b5e733a02,63,look at laptop under the desklamp,light,True,10.0,7,,0.143
+caa3ad32-5265-498a-841c-d26cfccbcb05,64,look at alarmclock under the desklamp,light,True,10.0,3,,0.333
+caa3ad32-5265-498a-841c-d26cfccbcb05,65,look at alarmclock under the desklamp,light,True,10.0,6,,0.333
+caa3ad32-5265-498a-841c-d26cfccbcb05,66,look at alarmclock under the desklamp,light,True,10.0,7,,0.286
+caa3ad32-5265-498a-841c-d26cfccbcb05,67,look at alarmclock under the desklamp,light,True,10.0,4,,0.25
+caa3ad32-5265-498a-841c-d26cfccbcb05,68,look at alarmclock under the desklamp,light,True,10.0,4,,0.25
+caa3ad32-5265-498a-841c-d26cfccbcb05,69,look at alarmclock under the desklamp,light,True,10.0,6,,0.167
+caa3ad32-5265-498a-841c-d26cfccbcb05,70,look at alarmclock under the desklamp,light,True,10.0,18,,0.222
+caa3ad32-5265-498a-841c-d26cfccbcb05,71,look at alarmclock under the desklamp,light,True,10.0,7,,0.143
+49bdb882-6a5e-493a-8bba-76a8238f5e9b,72,put some book on sidetable,pick_place,True,10.0,4,,0.25
+49bdb882-6a5e-493a-8bba-76a8238f5e9b,73,put some book on sidetable,pick_place,True,10.0,6,,0.333
+49bdb882-6a5e-493a-8bba-76a8238f5e9b,74,put some book on sidetable,pick_place,True,10.0,8,,0.125
+49bdb882-6a5e-493a-8bba-76a8238f5e9b,75,put some book on sidetable,pick_place,True,10.0,5,,0.2
+49bdb882-6a5e-493a-8bba-76a8238f5e9b,76,put some book on sidetable,pick_place,True,10.0,6,,0.333
+49bdb882-6a5e-493a-8bba-76a8238f5e9b,77,put some book on sidetable,pick_place,True,10.0,8,,0.25
+49bdb882-6a5e-493a-8bba-76a8238f5e9b,78,put some book on sidetable,pick_place,True,10.0,8,,0.25
+49bdb882-6a5e-493a-8bba-76a8238f5e9b,79,put some book on sidetable,pick_place,True,10.0,7,,0.143
+64a0f327-6fe1-4bf7-9e83-5b8f33996e63,80,put some winebottle on shelf,pick_place,True,10.0,4,,0.25
+64a0f327-6fe1-4bf7-9e83-5b8f33996e63,81,put some winebottle on shelf,pick_place,True,10.0,6,,0.333
+64a0f327-6fe1-4bf7-9e83-5b8f33996e63,82,put some winebottle on shelf,pick_place,True,10.0,8,,0.125
+64a0f327-6fe1-4bf7-9e83-5b8f33996e63,83,put some winebottle on shelf,pick_place,True,10.0,10,,0.2
+64a0f327-6fe1-4bf7-9e83-5b8f33996e63,84,put some winebottle on shelf,pick_place,True,10.0,4,,0.25
+64a0f327-6fe1-4bf7-9e83-5b8f33996e63,85,put some winebottle on shelf,pick_place,True,10.0,7,,0.143
+64a0f327-6fe1-4bf7-9e83-5b8f33996e63,86,put some winebottle on shelf,pick_place,True,10.0,4,,0.25
+64a0f327-6fe1-4bf7-9e83-5b8f33996e63,87,put some winebottle on shelf,pick_place,True,10.0,25,,0.24
+a82455d6-8282-44de-83c1-a4f1c06f5701,88,put some tissuebox on toilet,pick_place,True,10.0,4,,0.25
+a82455d6-8282-44de-83c1-a4f1c06f5701,89,put some tissuebox on toilet,pick_place,True,10.0,6,,0.167
+a82455d6-8282-44de-83c1-a4f1c06f5701,90,put some tissuebox on toilet,pick_place,True,10.0,31,,0.226
+a82455d6-8282-44de-83c1-a4f1c06f5701,91,put some tissuebox on toilet,pick_place,True,10.0,8,,0.25
+a82455d6-8282-44de-83c1-a4f1c06f5701,92,put some tissuebox on toilet,pick_place,True,10.0,5,,0.2
+a82455d6-8282-44de-83c1-a4f1c06f5701,93,put some tissuebox on toilet,pick_place,True,10.0,9,,0.222
+a82455d6-8282-44de-83c1-a4f1c06f5701,94,put some tissuebox on toilet,pick_place,True,10.0,4,,0.25
+a82455d6-8282-44de-83c1-a4f1c06f5701,95,put some tissuebox on toilet,pick_place,True,10.0,9,,0.222
+50b90777-a88b-45d7-95e7-8a158cf5aa03,96,find two spraybottle and put them in toilet,two_obj,False,0.0,50,wrong_obj: 拿了别的物品,0.24
+50b90777-a88b-45d7-95e7-8a158cf5aa03,97,find two spraybottle and put them in toilet,two_obj,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.16
+d817d1fd-8008-4c1b-9504-647f528b14ef,98,put two spraybottle in cabinet,two_obj,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.2
+29b43b6a-2728-4333-8bd5-384840ad2722,99,put two newspaper in drawer,two_obj,True,10.0,9,,0.222
+29b43b6a-2728-4333-8bd5-384840ad2722,100,put two newspaper in drawer,two_obj,True,10.0,5,,0.2
+29b43b6a-2728-4333-8bd5-384840ad2722,101,put two newspaper in drawer,two_obj,True,10.0,6,,0.167
+29b43b6a-2728-4333-8bd5-384840ad2722,102,put two newspaper in drawer,two_obj,True,10.0,8,,0.25
+29b43b6a-2728-4333-8bd5-384840ad2722,103,put two newspaper in drawer,two_obj,True,10.0,6,,0.167
+29b43b6a-2728-4333-8bd5-384840ad2722,104,put two newspaper in drawer,two_obj,True,10.0,10,,0.2
+29b43b6a-2728-4333-8bd5-384840ad2722,105,put two newspaper in drawer,two_obj,True,10.0,7,,0.143
+29b43b6a-2728-4333-8bd5-384840ad2722,106,put two newspaper in drawer,two_obj,True,10.0,3,,0.333
+50b90777-a88b-45d7-95e7-8a158cf5aa03,107,find two spraybottle and put them in toilet,two_obj,True,10.0,3,,0.333
+50b90777-a88b-45d7-95e7-8a158cf5aa03,108,find two spraybottle and put them in toilet,two_obj,True,10.0,6,,0.333
+50b90777-a88b-45d7-95e7-8a158cf5aa03,109,find two spraybottle and put them in toilet,two_obj,True,10.0,8,,0.125
+50b90777-a88b-45d7-95e7-8a158cf5aa03,110,find two spraybottle and put them in toilet,two_obj,True,10.0,9,,0.222
+50b90777-a88b-45d7-95e7-8a158cf5aa03,111,find two spraybottle and put them in toilet,two_obj,True,10.0,6,,0.333
+50b90777-a88b-45d7-95e7-8a158cf5aa03,112,find two spraybottle and put them in toilet,two_obj,True,10.0,11,,0.182
+a0618451-763d-40ed-ba6f-1f48e9ad2027,113,put two spraybottle in garbagecan,two_obj,True,10.0,8,,0.25
+a0618451-763d-40ed-ba6f-1f48e9ad2027,114,put two spraybottle in garbagecan,two_obj,True,10.0,13,,0.231
+a0618451-763d-40ed-ba6f-1f48e9ad2027,115,put two spraybottle in garbagecan,two_obj,True,10.0,9,,0.111
+a0618451-763d-40ed-ba6f-1f48e9ad2027,116,put two spraybottle in garbagecan,two_obj,True,10.0,20,,0.15
+a0618451-763d-40ed-ba6f-1f48e9ad2027,117,put two spraybottle in garbagecan,two_obj,True,10.0,21,,0.143
+a0618451-763d-40ed-ba6f-1f48e9ad2027,118,put two spraybottle in garbagecan,two_obj,True,10.0,6,,0.333
+a0618451-763d-40ed-ba6f-1f48e9ad2027,119,put two spraybottle in garbagecan,two_obj,True,10.0,6,,0.333
+a0618451-763d-40ed-ba6f-1f48e9ad2027,120,put two spraybottle in garbagecan,two_obj,True,10.0,4,,0.25
+d817d1fd-8008-4c1b-9504-647f528b14ef,121,put two spraybottle in cabinet,two_obj,True,10.0,9,,0.222
+d817d1fd-8008-4c1b-9504-647f528b14ef,122,put two spraybottle in cabinet,two_obj,True,10.0,7,,0.143
+d817d1fd-8008-4c1b-9504-647f528b14ef,123,put two spraybottle in cabinet,two_obj,True,10.0,4,,0.25
+d817d1fd-8008-4c1b-9504-647f528b14ef,124,put two spraybottle in cabinet,two_obj,True,10.0,12,,0.25
+d817d1fd-8008-4c1b-9504-647f528b14ef,125,put two spraybottle in cabinet,two_obj,True,10.0,5,,0.2
+d817d1fd-8008-4c1b-9504-647f528b14ef,126,put two spraybottle in cabinet,two_obj,True,10.0,7,,0.286
+d817d1fd-8008-4c1b-9504-647f528b14ef,127,put two spraybottle in cabinet,two_obj,True,10.0,3,,0.333

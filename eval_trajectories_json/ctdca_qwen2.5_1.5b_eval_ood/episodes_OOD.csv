@@ -1,0 +1,129 @@
+episode_id,task_id,task,task_type,success,episode_reward,n_steps,failure_mode,loop_ratio
+4845ff10-ced1-4b82-a837-3dd72d5aa565,0,clean some cloth and put it in cabinet,clean,False,0.0,50,semantic: 未尝试用水槽,0.26
+ab846101-93f3-4b2a-8593-be49e9e8377e,1,clean some cloth and put it in cabinet,clean,False,0.0,50,semantic: 未尝试用水槽,0.22
+ab846101-93f3-4b2a-8593-be49e9e8377e,2,clean some cloth and put it in cabinet,clean,False,0.0,50,other_clean,0.24
+cb32df8f-330c-4c36-a572-1c4947e78114,3,clean some cloth and put it in cabinet,clean,False,0.0,50,semantic: 未尝试用水槽,0.28
+0d33ee00-2ad2-4039-aa13-b4448e95bef0,4,clean some soapbar and put it in cabinet,clean,True,10.0,12,,0.167
+0d33ee00-2ad2-4039-aa13-b4448e95bef0,5,clean some soapbar and put it in cabinet,clean,True,10.0,6,,0.167
+0d33ee00-2ad2-4039-aa13-b4448e95bef0,6,clean some soapbar and put it in cabinet,clean,True,10.0,8,,0.25
+0d33ee00-2ad2-4039-aa13-b4448e95bef0,7,clean some soapbar and put it in cabinet,clean,True,10.0,6,,0.167
+0d33ee00-2ad2-4039-aa13-b4448e95bef0,8,clean some soapbar and put it in cabinet,clean,True,10.0,6,,0.167
+0d33ee00-2ad2-4039-aa13-b4448e95bef0,9,clean some soapbar and put it in cabinet,clean,True,10.0,7,,0.286
+0d33ee00-2ad2-4039-aa13-b4448e95bef0,10,clean some soapbar and put it in cabinet,clean,True,10.0,14,,0.214
+0d33ee00-2ad2-4039-aa13-b4448e95bef0,11,clean some soapbar and put it in cabinet,clean,True,10.0,6,,0.167
+4845ff10-ced1-4b82-a837-3dd72d5aa565,12,clean some cloth and put it in cabinet,clean,True,10.0,6,,0.333
+4845ff10-ced1-4b82-a837-3dd72d5aa565,13,clean some cloth and put it in cabinet,clean,True,10.0,8,,0.25
+4845ff10-ced1-4b82-a837-3dd72d5aa565,14,clean some cloth and put it in cabinet,clean,True,10.0,4,,0.25
+4845ff10-ced1-4b82-a837-3dd72d5aa565,15,clean some cloth and put it in cabinet,clean,True,10.0,7,,0.286
+4845ff10-ced1-4b82-a837-3dd72d5aa565,16,clean some cloth and put it in cabinet,clean,True,10.0,49,,0.224
+4845ff10-ced1-4b82-a837-3dd72d5aa565,17,clean some cloth and put it in cabinet,clean,True,10.0,7,,0.286
+4845ff10-ced1-4b82-a837-3dd72d5aa565,18,clean some cloth and put it in cabinet,clean,True,10.0,22,,0.273
+ab846101-93f3-4b2a-8593-be49e9e8377e,19,clean some cloth and put it in cabinet,clean,True,10.0,7,,0.286
+ab846101-93f3-4b2a-8593-be49e9e8377e,20,clean some cloth and put it in cabinet,clean,True,10.0,6,,0.167
+ab846101-93f3-4b2a-8593-be49e9e8377e,21,clean some cloth and put it in cabinet,clean,True,10.0,4,,0.25
+ab846101-93f3-4b2a-8593-be49e9e8377e,22,clean some cloth and put it in cabinet,clean,True,10.0,7,,0.286
+ab846101-93f3-4b2a-8593-be49e9e8377e,23,clean some cloth and put it in cabinet,clean,True,10.0,7,,0.143
+ab846101-93f3-4b2a-8593-be49e9e8377e,24,clean some cloth and put it in cabinet,clean,True,10.0,7,,0.286
+adb49a8c-1012-49cb-8d85-176209775722,25,put a clean egg in microwave,clean,True,10.0,15,,0.2
+adb49a8c-1012-49cb-8d85-176209775722,26,put a clean egg in microwave,clean,True,10.0,9,,0.222
+adb49a8c-1012-49cb-8d85-176209775722,27,put a clean egg in microwave,clean,True,10.0,7,,0.143
+adb49a8c-1012-49cb-8d85-176209775722,28,put a clean egg in microwave,clean,True,10.0,8,,0.25
+adb49a8c-1012-49cb-8d85-176209775722,29,put a clean egg in microwave,clean,True,10.0,7,,0.143
+adb49a8c-1012-49cb-8d85-176209775722,30,put a clean egg in microwave,clean,True,10.0,6,,0.167
+adb49a8c-1012-49cb-8d85-176209775722,31,put a clean egg in microwave,clean,True,10.0,13,,0.231
+adb49a8c-1012-49cb-8d85-176209775722,32,put a clean egg in microwave,clean,True,10.0,6,,0.167
+cb32df8f-330c-4c36-a572-1c4947e78114,33,clean some cloth and put it in cabinet,clean,True,10.0,30,,0.167
+cb32df8f-330c-4c36-a572-1c4947e78114,34,clean some cloth and put it in cabinet,clean,True,10.0,8,,0.25
+cb32df8f-330c-4c36-a572-1c4947e78114,35,clean some cloth and put it in cabinet,clean,True,10.0,7,,0.143
+cb32df8f-330c-4c36-a572-1c4947e78114,36,clean some cloth and put it in cabinet,clean,True,10.0,8,,0.25
+cb32df8f-330c-4c36-a572-1c4947e78114,37,clean some cloth and put it in cabinet,clean,True,10.0,3,,0.333
+cb32df8f-330c-4c36-a572-1c4947e78114,38,clean some cloth and put it in cabinet,clean,True,10.0,12,,0.167
+cb32df8f-330c-4c36-a572-1c4947e78114,39,clean some cloth and put it in cabinet,clean,True,10.0,3,,0.333
+7663688e-a28e-4ba2-84d1-90c7f6af06df,40,put a cool tomato in microwave,cool,False,0.0,50,semantic: 未尝试用冰箱(找现成凉物/其他歧义),0.28
+7663688e-a28e-4ba2-84d1-90c7f6af06df,41,put a cool tomato in microwave,cool,True,10.0,16,,0.25
+7663688e-a28e-4ba2-84d1-90c7f6af06df,42,put a cool tomato in microwave,cool,True,10.0,6,,0.167
+7663688e-a28e-4ba2-84d1-90c7f6af06df,43,put a cool tomato in microwave,cool,True,10.0,12,,0.167
+7663688e-a28e-4ba2-84d1-90c7f6af06df,44,put a cool tomato in microwave,cool,True,10.0,9,,0.222
+7663688e-a28e-4ba2-84d1-90c7f6af06df,45,put a cool tomato in microwave,cool,True,10.0,8,,0.125
+7663688e-a28e-4ba2-84d1-90c7f6af06df,46,put a cool tomato in microwave,cool,True,10.0,10,,0.2
+7663688e-a28e-4ba2-84d1-90c7f6af06df,47,put a cool tomato in microwave,cool,True,10.0,7,,0.286
+2b081d5e-6482-4dd4-8593-c4970a1079af,48,put a hot tomato in garbagecan,heat,False,0.0,50,semantic: 未尝试用微波炉,0.24
+b283ded7-2c85-4848-bd64-46bd3942b9e7,49,put a hot apple in fridge,heat,False,0.0,50,semantic: 未尝试用微波炉,0.22
+2b081d5e-6482-4dd4-8593-c4970a1079af,50,put a hot tomato in garbagecan,heat,True,10.0,16,,0.25
+2b081d5e-6482-4dd4-8593-c4970a1079af,51,put a hot tomato in garbagecan,heat,True,10.0,10,,0.2
+2b081d5e-6482-4dd4-8593-c4970a1079af,52,put a hot tomato in garbagecan,heat,True,10.0,7,,0.143
+2b081d5e-6482-4dd4-8593-c4970a1079af,53,put a hot tomato in garbagecan,heat,True,10.0,8,,0.25
+2b081d5e-6482-4dd4-8593-c4970a1079af,54,put a hot tomato in garbagecan,heat,True,10.0,7,,0.143
+2b081d5e-6482-4dd4-8593-c4970a1079af,55,put a hot tomato in garbagecan,heat,True,10.0,7,,0.143
+2b081d5e-6482-4dd4-8593-c4970a1079af,56,put a hot tomato in garbagecan,heat,True,10.0,10,,0.2
+5097fb18-f5f5-46d6-b265-3fd79fd06a1d,57,heat some apple and put it in fridge,heat,True,10.0,40,,0.275
+5097fb18-f5f5-46d6-b265-3fd79fd06a1d,58,heat some apple and put it in fridge,heat,True,10.0,13,,0.231
+5097fb18-f5f5-46d6-b265-3fd79fd06a1d,59,heat some apple and put it in fridge,heat,True,10.0,23,,0.217
+5097fb18-f5f5-46d6-b265-3fd79fd06a1d,60,heat some apple and put it in fridge,heat,True,10.0,14,,0.214
+5097fb18-f5f5-46d6-b265-3fd79fd06a1d,61,heat some apple and put it in fridge,heat,True,10.0,4,,0.25
+5097fb18-f5f5-46d6-b265-3fd79fd06a1d,62,heat some apple and put it in fridge,heat,True,10.0,7,,0.143
+5097fb18-f5f5-46d6-b265-3fd79fd06a1d,63,heat some apple and put it in fridge,heat,True,10.0,7,,0.286
+5097fb18-f5f5-46d6-b265-3fd79fd06a1d,64,heat some apple and put it in fridge,heat,True,10.0,4,,0.25
+b283ded7-2c85-4848-bd64-46bd3942b9e7,65,put a hot apple in fridge,heat,True,10.0,14,,0.214
+b283ded7-2c85-4848-bd64-46bd3942b9e7,66,put a hot apple in fridge,heat,True,10.0,5,,0.2
+b283ded7-2c85-4848-bd64-46bd3942b9e7,67,put a hot apple in fridge,heat,True,10.0,8,,0.25
+b283ded7-2c85-4848-bd64-46bd3942b9e7,68,put a hot apple in fridge,heat,True,10.0,7,,0.143
+b283ded7-2c85-4848-bd64-46bd3942b9e7,69,put a hot apple in fridge,heat,True,10.0,13,,0.231
+b283ded7-2c85-4848-bd64-46bd3942b9e7,70,put a hot apple in fridge,heat,True,10.0,6,,0.167
+b283ded7-2c85-4848-bd64-46bd3942b9e7,71,put a hot apple in fridge,heat,True,10.0,8,,0.25
+bf64c4ba-13fe-4974-b595-59530242331d,72,put a hot tomato in garbagecan,heat,True,10.0,28,,0.286
+bf64c4ba-13fe-4974-b595-59530242331d,73,put a hot tomato in garbagecan,heat,True,10.0,7,,0.286
+bf64c4ba-13fe-4974-b595-59530242331d,74,put a hot tomato in garbagecan,heat,True,10.0,22,,0.273
+bf64c4ba-13fe-4974-b595-59530242331d,75,put a hot tomato in garbagecan,heat,True,10.0,7,,0.286
+bf64c4ba-13fe-4974-b595-59530242331d,76,put a hot tomato in garbagecan,heat,True,10.0,34,,0.206
+bf64c4ba-13fe-4974-b595-59530242331d,77,put a hot tomato in garbagecan,heat,True,10.0,8,,0.25
+bf64c4ba-13fe-4974-b595-59530242331d,78,put a hot tomato in garbagecan,heat,True,10.0,21,,0.19
+bf64c4ba-13fe-4974-b595-59530242331d,79,put a hot tomato in garbagecan,heat,True,10.0,29,,0.241
+63757f16-1cbd-4812-904a-2620a83f80b6,80,examine the book with the desklamp,light,False,0.0,50,semantic: 未尝试开台灯,0.22
+e7ba4809-de37-4e2f-a3b5-c33f17476f21,81,examine the cd with the desklamp,light,False,0.0,50,semantic: 未尝试开台灯,0.26
+63757f16-1cbd-4812-904a-2620a83f80b6,82,examine the book with the desklamp,light,True,10.0,11,,0.273
+63757f16-1cbd-4812-904a-2620a83f80b6,83,examine the book with the desklamp,light,True,10.0,4,,0.25
+63757f16-1cbd-4812-904a-2620a83f80b6,84,examine the book with the desklamp,light,True,10.0,7,,0.143
+63757f16-1cbd-4812-904a-2620a83f80b6,85,examine the book with the desklamp,light,True,10.0,27,,0.222
+63757f16-1cbd-4812-904a-2620a83f80b6,86,examine the book with the desklamp,light,True,10.0,6,,0.167
+63757f16-1cbd-4812-904a-2620a83f80b6,87,examine the book with the desklamp,light,True,10.0,6,,0.167
+63757f16-1cbd-4812-904a-2620a83f80b6,88,examine the book with the desklamp,light,True,10.0,15,,0.2
+e7ba4809-de37-4e2f-a3b5-c33f17476f21,89,examine the cd with the desklamp,light,True,10.0,7,,0.286
+e7ba4809-de37-4e2f-a3b5-c33f17476f21,90,examine the cd with the desklamp,light,True,10.0,8,,0.25
+e7ba4809-de37-4e2f-a3b5-c33f17476f21,91,examine the cd with the desklamp,light,True,10.0,8,,0.25
+e7ba4809-de37-4e2f-a3b5-c33f17476f21,92,examine the cd with the desklamp,light,True,10.0,36,,0.222
+e7ba4809-de37-4e2f-a3b5-c33f17476f21,93,examine the cd with the desklamp,light,True,10.0,14,,0.214
+e7ba4809-de37-4e2f-a3b5-c33f17476f21,94,examine the cd with the desklamp,light,True,10.0,18,,0.167
+e7ba4809-de37-4e2f-a3b5-c33f17476f21,95,examine the cd with the desklamp,light,True,10.0,21,,0.238
+36a820cb-2658-406a-a01b-f6deaa47ea30,96,put a pencil in shelf,pick_place,False,0.0,50,wrong_obj: 拿了别的物品,0.22
+36a820cb-2658-406a-a01b-f6deaa47ea30,97,put a pencil in shelf,pick_place,True,10.0,4,,0.25
+36a820cb-2658-406a-a01b-f6deaa47ea30,98,put a pencil in shelf,pick_place,True,10.0,8,,0.125
+36a820cb-2658-406a-a01b-f6deaa47ea30,99,put a pencil in shelf,pick_place,True,10.0,7,,0.286
+36a820cb-2658-406a-a01b-f6deaa47ea30,100,put a pencil in shelf,pick_place,True,10.0,7,,0.286
+36a820cb-2658-406a-a01b-f6deaa47ea30,101,put a pencil in shelf,pick_place,True,10.0,27,,0.185
+36a820cb-2658-406a-a01b-f6deaa47ea30,102,put a pencil in shelf,pick_place,True,10.0,12,,0.167
+36a820cb-2658-406a-a01b-f6deaa47ea30,103,put a pencil in shelf,pick_place,True,10.0,6,,0.333
+54dbdc18-7944-4179-9a0c-67cdbed6805f,104,put a saltshaker in drawer,pick_place,True,10.0,15,,0.2
+54dbdc18-7944-4179-9a0c-67cdbed6805f,105,put a saltshaker in drawer,pick_place,True,10.0,22,,0.227
+54dbdc18-7944-4179-9a0c-67cdbed6805f,106,put a saltshaker in drawer,pick_place,True,10.0,8,,0.25
+54dbdc18-7944-4179-9a0c-67cdbed6805f,107,put a saltshaker in drawer,pick_place,True,10.0,25,,0.2
+54dbdc18-7944-4179-9a0c-67cdbed6805f,108,put a saltshaker in drawer,pick_place,True,10.0,4,,0.25
+54dbdc18-7944-4179-9a0c-67cdbed6805f,109,put a saltshaker in drawer,pick_place,True,10.0,11,,0.273
+54dbdc18-7944-4179-9a0c-67cdbed6805f,110,put a saltshaker in drawer,pick_place,True,10.0,9,,0.222
+54dbdc18-7944-4179-9a0c-67cdbed6805f,111,put a saltshaker in drawer,pick_place,True,10.0,20,,0.2
+200331e8-4a27-4b2d-9558-0ca9deaa8c39,112,find two soapbar and put them in cabinet,two_obj,False,0.0,50,wrong_obj: 拿了别的物品,0.24
+200331e8-4a27-4b2d-9558-0ca9deaa8c39,113,find two soapbar and put them in cabinet,two_obj,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.22
+42a9781b-4f8f-40b0-ae35-f382f9024b5d,114,find two peppershaker and put them in drawer,two_obj,False,0.0,50,wrong_obj: 拿了别的物品,0.24
+42a9781b-4f8f-40b0-ae35-f382f9024b5d,115,find two peppershaker and put them in drawer,two_obj,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.26
+200331e8-4a27-4b2d-9558-0ca9deaa8c39,116,find two soapbar and put them in cabinet,two_obj,True,10.0,9,,0.222
+200331e8-4a27-4b2d-9558-0ca9deaa8c39,117,find two soapbar and put them in cabinet,two_obj,True,10.0,8,,0.125
+200331e8-4a27-4b2d-9558-0ca9deaa8c39,118,find two soapbar and put them in cabinet,two_obj,True,10.0,20,,0.2
+200331e8-4a27-4b2d-9558-0ca9deaa8c39,119,find two soapbar and put them in cabinet,two_obj,True,10.0,13,,0.231
+200331e8-4a27-4b2d-9558-0ca9deaa8c39,120,find two soapbar and put them in cabinet,two_obj,True,10.0,38,,0.237
+200331e8-4a27-4b2d-9558-0ca9deaa8c39,121,find two soapbar and put them in cabinet,two_obj,True,10.0,13,,0.231
+42a9781b-4f8f-40b0-ae35-f382f9024b5d,122,find two peppershaker and put them in drawer,two_obj,True,10.0,25,,0.24
+42a9781b-4f8f-40b0-ae35-f382f9024b5d,123,find two peppershaker and put them in drawer,two_obj,True,10.0,7,,0.143
+42a9781b-4f8f-40b0-ae35-f382f9024b5d,124,find two peppershaker and put them in drawer,two_obj,True,10.0,6,,0.333
+42a9781b-4f8f-40b0-ae35-f382f9024b5d,125,find two peppershaker and put them in drawer,two_obj,True,10.0,46,,0.152
+42a9781b-4f8f-40b0-ae35-f382f9024b5d,126,find two peppershaker and put them in drawer,two_obj,True,10.0,8,,0.125
+42a9781b-4f8f-40b0-ae35-f382f9024b5d,127,find two peppershaker and put them in drawer,two_obj,True,10.0,6,,0.167

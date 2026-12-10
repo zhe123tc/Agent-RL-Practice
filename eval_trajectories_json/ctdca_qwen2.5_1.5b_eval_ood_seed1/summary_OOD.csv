@@ -1,0 +1,7 @@
+task_type,n_episodes,n_success,success_rate,failure_modes
+clean,24,23,95.8%,other_clean=1
+cool,24,24,100.0%,
+heat,16,15,93.8%,semantic: 未尝试用微波炉=1
+light,16,14,87.5%,semantic: 未尝试开台灯=2
+pick_place,32,28,87.5%,search: 撞满步数仍未找到/拿起目标物=2; wrong_obj: 拿了别的物品=2
+two_obj,16,16,100.0%,

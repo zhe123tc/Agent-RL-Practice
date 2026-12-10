@@ -1,0 +1,7 @@
+task_type,n_episodes,n_success,success_rate,failure_modes
+clean,8,8,100.0%,
+cool,8,8,100.0%,
+heat,16,15,93.8%,semantic: 未尝试用微波炉=1
+light,24,19,79.2%,semantic: 未尝试开台灯=5
+pick_place,64,60,93.8%,search: 撞满步数仍未找到/拿起目标物=4
+two_obj,8,7,87.5%,search: 撞满步数仍未找到/拿起目标物=1

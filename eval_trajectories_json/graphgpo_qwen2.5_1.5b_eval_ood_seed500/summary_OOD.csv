@@ -1,0 +1,7 @@
+task_type,n_episodes,n_success,success_rate,failure_modes
+clean,32,28,87.5%,semantic: 未尝试用水槽=4
+cool,16,16,100.0%,
+heat,8,6,75.0%,implicit: 放了微波炉但未启动(use)=2
+light,8,5,62.5%,semantic: 未尝试开台灯=3
+pick_place,48,36,75.0%,search: 撞满步数仍未找到/拿起目标物=6; loop: 动作高频重复(卡死)=3; delivery: 拿放完成但任务未判成功(位置/状态不对)=2; wrong_obj: 拿了别的物品=1
+two_obj,16,15,93.8%,wrong_obj: 拿了别的物品=1

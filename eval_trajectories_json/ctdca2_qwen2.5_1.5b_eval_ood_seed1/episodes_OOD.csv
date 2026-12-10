@@ -1,0 +1,129 @@
+episode_id,task_id,task,task_type,success,episode_reward,n_steps,failure_mode,loop_ratio
+510cedc2-c632-4b75-96b0-181853f8fdbc,0,clean some cloth and put it in cabinet,clean,False,0.0,50,semantic: 未尝试用水槽,0.18
+b3cc1516-9f60-4639-a555-dcb22ab05455,1,clean some spatula and put it in drawer,clean,False,0.0,50,semantic: 未尝试用水槽,0.4
+510cedc2-c632-4b75-96b0-181853f8fdbc,2,clean some cloth and put it in cabinet,clean,True,10.0,42,,0.238
+510cedc2-c632-4b75-96b0-181853f8fdbc,3,clean some cloth and put it in cabinet,clean,True,10.0,9,,0.111
+510cedc2-c632-4b75-96b0-181853f8fdbc,4,clean some cloth and put it in cabinet,clean,True,10.0,9,,0.333
+510cedc2-c632-4b75-96b0-181853f8fdbc,5,clean some cloth and put it in cabinet,clean,True,10.0,6,,0.167
+510cedc2-c632-4b75-96b0-181853f8fdbc,6,clean some cloth and put it in cabinet,clean,True,10.0,6,,0.167
+510cedc2-c632-4b75-96b0-181853f8fdbc,7,clean some cloth and put it in cabinet,clean,True,10.0,33,,0.182
+510cedc2-c632-4b75-96b0-181853f8fdbc,8,clean some cloth and put it in cabinet,clean,True,10.0,7,,0.143
+b3cc1516-9f60-4639-a555-dcb22ab05455,9,clean some spatula and put it in drawer,clean,True,10.0,9,,0.111
+b3cc1516-9f60-4639-a555-dcb22ab05455,10,clean some spatula and put it in drawer,clean,True,10.0,6,,0.167
+b3cc1516-9f60-4639-a555-dcb22ab05455,11,clean some spatula and put it in drawer,clean,True,10.0,13,,0.154
+b3cc1516-9f60-4639-a555-dcb22ab05455,12,clean some spatula and put it in drawer,clean,True,10.0,10,,0.2
+b3cc1516-9f60-4639-a555-dcb22ab05455,13,clean some spatula and put it in drawer,clean,True,10.0,8,,0.125
+b3cc1516-9f60-4639-a555-dcb22ab05455,14,clean some spatula and put it in drawer,clean,True,10.0,6,,0.333
+b3cc1516-9f60-4639-a555-dcb22ab05455,15,clean some spatula and put it in drawer,clean,True,10.0,7,,0.143
+ca300c4a-8bbe-49c3-b682-c4137ae02871,16,put a clean spatula in drawer,clean,True,10.0,9,,0.111
+ca300c4a-8bbe-49c3-b682-c4137ae02871,17,put a clean spatula in drawer,clean,True,10.0,8,,0.25
+ca300c4a-8bbe-49c3-b682-c4137ae02871,18,put a clean spatula in drawer,clean,True,10.0,7,,0.143
+ca300c4a-8bbe-49c3-b682-c4137ae02871,19,put a clean spatula in drawer,clean,True,10.0,8,,0.25
+ca300c4a-8bbe-49c3-b682-c4137ae02871,20,put a clean spatula in drawer,clean,True,10.0,3,,0.333
+ca300c4a-8bbe-49c3-b682-c4137ae02871,21,put a clean spatula in drawer,clean,True,10.0,8,,0.125
+ca300c4a-8bbe-49c3-b682-c4137ae02871,22,put a clean spatula in drawer,clean,True,10.0,3,,0.333
+ca300c4a-8bbe-49c3-b682-c4137ae02871,23,put a clean spatula in drawer,clean,True,10.0,7,,0.143
+19029b4f-9397-448d-8cd3-65935d62d106,24,cool some mug and put it in cabinet,cool,False,0.0,50,semantic: 未尝试用冰箱(找现成凉物/其他歧义),0.26
+8fe815fd-954a-403f-8e27-639ea8139783,25,cool some mug and put it in coffeemachine,cool,False,0.0,50,semantic: 未尝试用冰箱(找现成凉物/其他歧义),0.3
+fe2ac30d-821b-489a-8eb7-f0261a450980,26,put a cool pan in countertop,cool,False,0.0,50,semantic: 未尝试用冰箱(找现成凉物/其他歧义),0.4
+fe2ac30d-821b-489a-8eb7-f0261a450980,27,put a cool pan in countertop,cool,False,0.0,50,semantic: 未尝试用冰箱(找现成凉物/其他歧义),0.22
+19029b4f-9397-448d-8cd3-65935d62d106,28,cool some mug and put it in cabinet,cool,True,10.0,6,,0.167
+19029b4f-9397-448d-8cd3-65935d62d106,29,cool some mug and put it in cabinet,cool,True,10.0,8,,0.25
+19029b4f-9397-448d-8cd3-65935d62d106,30,cool some mug and put it in cabinet,cool,True,10.0,6,,0.167
+19029b4f-9397-448d-8cd3-65935d62d106,31,cool some mug and put it in cabinet,cool,True,10.0,6,,0.167
+19029b4f-9397-448d-8cd3-65935d62d106,32,cool some mug and put it in cabinet,cool,True,10.0,7,,0.286
+19029b4f-9397-448d-8cd3-65935d62d106,33,cool some mug and put it in cabinet,cool,True,10.0,8,,0.125
+19029b4f-9397-448d-8cd3-65935d62d106,34,cool some mug and put it in cabinet,cool,True,10.0,6,,0.167
+8fe815fd-954a-403f-8e27-639ea8139783,35,cool some mug and put it in coffeemachine,cool,True,10.0,6,,0.167
+8fe815fd-954a-403f-8e27-639ea8139783,36,cool some mug and put it in coffeemachine,cool,True,10.0,12,,0.167
+8fe815fd-954a-403f-8e27-639ea8139783,37,cool some mug and put it in coffeemachine,cool,True,10.0,9,,0.222
+8fe815fd-954a-403f-8e27-639ea8139783,38,cool some mug and put it in coffeemachine,cool,True,10.0,8,,0.125
+8fe815fd-954a-403f-8e27-639ea8139783,39,cool some mug and put it in coffeemachine,cool,True,10.0,7,,0.143
+8fe815fd-954a-403f-8e27-639ea8139783,40,cool some mug and put it in coffeemachine,cool,True,10.0,7,,0.286
+8fe815fd-954a-403f-8e27-639ea8139783,41,cool some mug and put it in coffeemachine,cool,True,10.0,7,,0.143
+fe2ac30d-821b-489a-8eb7-f0261a450980,42,put a cool pan in countertop,cool,True,10.0,7,,0.143
+fe2ac30d-821b-489a-8eb7-f0261a450980,43,put a cool pan in countertop,cool,True,10.0,8,,0.125
+fe2ac30d-821b-489a-8eb7-f0261a450980,44,put a cool pan in countertop,cool,True,10.0,4,,0.25
+fe2ac30d-821b-489a-8eb7-f0261a450980,45,put a cool pan in countertop,cool,True,10.0,7,,0.286
+fe2ac30d-821b-489a-8eb7-f0261a450980,46,put a cool pan in countertop,cool,True,10.0,12,,0.167
+fe2ac30d-821b-489a-8eb7-f0261a450980,47,put a cool pan in countertop,cool,True,10.0,8,,0.125
+2f0a897e-b19f-49eb-af06-f40908ff8537,48,put a hot mug in coffeemachine,heat,False,0.0,50,implicit: 放了微波炉但未启动(use),0.22
+2f0a897e-b19f-49eb-af06-f40908ff8537,49,put a hot mug in coffeemachine,heat,False,0.0,50,semantic: 未尝试用微波炉,0.3
+93686cd9-93cd-4ff7-b218-aad43fb7bd89,50,heat some apple and put it in fridge,heat,False,0.0,50,semantic: 未尝试用微波炉,0.2
+93686cd9-93cd-4ff7-b218-aad43fb7bd89,51,heat some apple and put it in fridge,heat,False,0.0,50,semantic: 未尝试用微波炉,0.24
+2f0a897e-b19f-49eb-af06-f40908ff8537,52,put a hot mug in coffeemachine,heat,True,10.0,8,,0.125
+2f0a897e-b19f-49eb-af06-f40908ff8537,53,put a hot mug in coffeemachine,heat,True,10.0,12,,0.25
+2f0a897e-b19f-49eb-af06-f40908ff8537,54,put a hot mug in coffeemachine,heat,True,10.0,4,,0.25
+2f0a897e-b19f-49eb-af06-f40908ff8537,55,put a hot mug in coffeemachine,heat,True,10.0,7,,0.143
+2f0a897e-b19f-49eb-af06-f40908ff8537,56,put a hot mug in coffeemachine,heat,True,10.0,7,,0.286
+2f0a897e-b19f-49eb-af06-f40908ff8537,57,put a hot mug in coffeemachine,heat,True,10.0,4,,0.25
+93686cd9-93cd-4ff7-b218-aad43fb7bd89,58,heat some apple and put it in fridge,heat,True,10.0,10,,0.1
+93686cd9-93cd-4ff7-b218-aad43fb7bd89,59,heat some apple and put it in fridge,heat,True,10.0,15,,0.133
+93686cd9-93cd-4ff7-b218-aad43fb7bd89,60,heat some apple and put it in fridge,heat,True,10.0,12,,0.167
+93686cd9-93cd-4ff7-b218-aad43fb7bd89,61,heat some apple and put it in fridge,heat,True,10.0,4,,0.25
+93686cd9-93cd-4ff7-b218-aad43fb7bd89,62,heat some apple and put it in fridge,heat,True,10.0,9,,0.222
+93686cd9-93cd-4ff7-b218-aad43fb7bd89,63,heat some apple and put it in fridge,heat,True,10.0,28,,0.143
+653546be-c049-4f60-b841-c6d571d37b3c,64,look at pencil under the desklamp,light,False,0.0,50,semantic: 未尝试开台灯,0.32
+653546be-c049-4f60-b841-c6d571d37b3c,65,look at pencil under the desklamp,light,False,0.0,50,semantic: 未尝试开台灯,0.32
+c26b9b34-99a5-424c-8216-e614ffe84166,66,look at bowl under the desklamp,light,False,0.0,50,semantic: 未尝试开台灯,0.38
+653546be-c049-4f60-b841-c6d571d37b3c,67,look at pencil under the desklamp,light,True,10.0,11,,0.182
+653546be-c049-4f60-b841-c6d571d37b3c,68,look at pencil under the desklamp,light,True,10.0,8,,0.125
+653546be-c049-4f60-b841-c6d571d37b3c,69,look at pencil under the desklamp,light,True,10.0,5,,0.2
+653546be-c049-4f60-b841-c6d571d37b3c,70,look at pencil under the desklamp,light,True,10.0,8,,0.125
+653546be-c049-4f60-b841-c6d571d37b3c,71,look at pencil under the desklamp,light,True,10.0,7,,0.143
+653546be-c049-4f60-b841-c6d571d37b3c,72,look at pencil under the desklamp,light,True,10.0,7,,0.143
+c26b9b34-99a5-424c-8216-e614ffe84166,73,look at bowl under the desklamp,light,True,10.0,8,,0.25
+c26b9b34-99a5-424c-8216-e614ffe84166,74,look at bowl under the desklamp,light,True,10.0,6,,0.167
+c26b9b34-99a5-424c-8216-e614ffe84166,75,look at bowl under the desklamp,light,True,10.0,4,,0.25
+c26b9b34-99a5-424c-8216-e614ffe84166,76,look at bowl under the desklamp,light,True,10.0,11,,0.182
+c26b9b34-99a5-424c-8216-e614ffe84166,77,look at bowl under the desklamp,light,True,10.0,8,,0.125
+c26b9b34-99a5-424c-8216-e614ffe84166,78,look at bowl under the desklamp,light,True,10.0,7,,0.286
+c26b9b34-99a5-424c-8216-e614ffe84166,79,look at bowl under the desklamp,light,True,10.0,25,,0.12
+06fb39bd-9fa8-4587-a30a-bdda9b3ba3d1,80,put a mug in desk,pick_place,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.24
+54d27814-5f92-4d62-86d6-8bda1699bd63,81,put a pencil in shelf,pick_place,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.24
+54d27814-5f92-4d62-86d6-8bda1699bd63,82,put a pencil in shelf,pick_place,False,0.0,50,loop: 动作高频重复(卡死),0.34
+a2013ad0-3466-4c1b-b49d-bf73379218f7,83,put some vase on safe,pick_place,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.22
+e4fdd702-7eb8-4bd4-9143-2226d4182c33,84,put some mug on desk,pick_place,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.3
+e4fdd702-7eb8-4bd4-9143-2226d4182c33,85,put some mug on desk,pick_place,False,0.0,50,wrong_obj: 拿了别的物品,0.16
+06fb39bd-9fa8-4587-a30a-bdda9b3ba3d1,86,put a mug in desk,pick_place,True,10.0,6,,0.167
+06fb39bd-9fa8-4587-a30a-bdda9b3ba3d1,87,put a mug in desk,pick_place,True,10.0,11,,0.182
+06fb39bd-9fa8-4587-a30a-bdda9b3ba3d1,88,put a mug in desk,pick_place,True,10.0,7,,0.143
+06fb39bd-9fa8-4587-a30a-bdda9b3ba3d1,89,put a mug in desk,pick_place,True,10.0,11,,0.182
+06fb39bd-9fa8-4587-a30a-bdda9b3ba3d1,90,put a mug in desk,pick_place,True,10.0,8,,0.125
+06fb39bd-9fa8-4587-a30a-bdda9b3ba3d1,91,put a mug in desk,pick_place,True,10.0,6,,0.167
+06fb39bd-9fa8-4587-a30a-bdda9b3ba3d1,92,put a mug in desk,pick_place,True,10.0,27,,0.111
+54d27814-5f92-4d62-86d6-8bda1699bd63,93,put a pencil in shelf,pick_place,True,10.0,4,,0.25
+54d27814-5f92-4d62-86d6-8bda1699bd63,94,put a pencil in shelf,pick_place,True,10.0,7,,0.143
+54d27814-5f92-4d62-86d6-8bda1699bd63,95,put a pencil in shelf,pick_place,True,10.0,11,,0.182
+54d27814-5f92-4d62-86d6-8bda1699bd63,96,put a pencil in shelf,pick_place,True,10.0,6,,0.167
+54d27814-5f92-4d62-86d6-8bda1699bd63,97,put a pencil in shelf,pick_place,True,10.0,6,,0.167
+54d27814-5f92-4d62-86d6-8bda1699bd63,98,put a pencil in shelf,pick_place,True,10.0,6,,0.167
+a2013ad0-3466-4c1b-b49d-bf73379218f7,99,put some vase on safe,pick_place,True,10.0,5,,0.2
+a2013ad0-3466-4c1b-b49d-bf73379218f7,100,put some vase on safe,pick_place,True,10.0,19,,0.105
+a2013ad0-3466-4c1b-b49d-bf73379218f7,101,put some vase on safe,pick_place,True,10.0,32,,0.156
+a2013ad0-3466-4c1b-b49d-bf73379218f7,102,put some vase on safe,pick_place,True,10.0,7,,0.143
+a2013ad0-3466-4c1b-b49d-bf73379218f7,103,put some vase on safe,pick_place,True,10.0,6,,0.167
+a2013ad0-3466-4c1b-b49d-bf73379218f7,104,put some vase on safe,pick_place,True,10.0,19,,0.105
+a2013ad0-3466-4c1b-b49d-bf73379218f7,105,put some vase on safe,pick_place,True,10.0,8,,0.125
+e4fdd702-7eb8-4bd4-9143-2226d4182c33,106,put some mug on desk,pick_place,True,10.0,5,,0.2
+e4fdd702-7eb8-4bd4-9143-2226d4182c33,107,put some mug on desk,pick_place,True,10.0,7,,0.143
+e4fdd702-7eb8-4bd4-9143-2226d4182c33,108,put some mug on desk,pick_place,True,10.0,7,,0.286
+e4fdd702-7eb8-4bd4-9143-2226d4182c33,109,put some mug on desk,pick_place,True,10.0,14,,0.143
+e4fdd702-7eb8-4bd4-9143-2226d4182c33,110,put some mug on desk,pick_place,True,10.0,24,,0.167
+e4fdd702-7eb8-4bd4-9143-2226d4182c33,111,put some mug on desk,pick_place,True,10.0,12,,0.25
+5c03f754-2ba4-4830-b33a-c297ab6ef1ac,112,find two toiletpaper and put them in cabinet,two_obj,True,10.0,9,,0.222
+5c03f754-2ba4-4830-b33a-c297ab6ef1ac,113,find two toiletpaper and put them in cabinet,two_obj,True,10.0,8,,0.125
+5c03f754-2ba4-4830-b33a-c297ab6ef1ac,114,find two toiletpaper and put them in cabinet,two_obj,True,10.0,8,,0.25
+5c03f754-2ba4-4830-b33a-c297ab6ef1ac,115,find two toiletpaper and put them in cabinet,two_obj,True,10.0,7,,0.143
+5c03f754-2ba4-4830-b33a-c297ab6ef1ac,116,find two toiletpaper and put them in cabinet,two_obj,True,10.0,6,,0.167
+5c03f754-2ba4-4830-b33a-c297ab6ef1ac,117,find two toiletpaper and put them in cabinet,two_obj,True,10.0,8,,0.125
+5c03f754-2ba4-4830-b33a-c297ab6ef1ac,118,find two toiletpaper and put them in cabinet,two_obj,True,10.0,6,,0.167
+5c03f754-2ba4-4830-b33a-c297ab6ef1ac,119,find two toiletpaper and put them in cabinet,two_obj,True,10.0,4,,0.25
+d52fb828-ad3b-4fcd-a3c6-f0db959ee080,120,put two soapbar in garbagecan,two_obj,True,10.0,8,,0.25
+d52fb828-ad3b-4fcd-a3c6-f0db959ee080,121,put two soapbar in garbagecan,two_obj,True,10.0,10,,0.1
+d52fb828-ad3b-4fcd-a3c6-f0db959ee080,122,put two soapbar in garbagecan,two_obj,True,10.0,6,,0.333
+d52fb828-ad3b-4fcd-a3c6-f0db959ee080,123,put two soapbar in garbagecan,two_obj,True,10.0,12,,0.167
+d52fb828-ad3b-4fcd-a3c6-f0db959ee080,124,put two soapbar in garbagecan,two_obj,True,10.0,8,,0.125
+d52fb828-ad3b-4fcd-a3c6-f0db959ee080,125,put two soapbar in garbagecan,two_obj,True,10.0,23,,0.174
+d52fb828-ad3b-4fcd-a3c6-f0db959ee080,126,put two soapbar in garbagecan,two_obj,True,10.0,8,,0.375
+d52fb828-ad3b-4fcd-a3c6-f0db959ee080,127,put two soapbar in garbagecan,two_obj,True,10.0,10,,0.2

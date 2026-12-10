@@ -1,0 +1,7 @@
+task_type,n_episodes,n_success,success_rate,failure_modes
+clean,32,27,84.4%,other_clean=4; semantic: 未尝试用水槽=1
+cool,16,16,100.0%,
+heat,8,8,100.0%,
+light,8,5,62.5%,semantic: 未尝试开台灯=3
+pick_place,48,44,91.7%,wrong_obj: 拿了别的物品=3; search: 撞满步数仍未找到/拿起目标物=1
+two_obj,16,16,100.0%,

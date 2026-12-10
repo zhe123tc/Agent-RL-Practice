@@ -1,0 +1,7 @@
+task_type,n_episodes,n_success,success_rate,failure_modes
+clean,40,32,80.0%,semantic: 未尝试用水槽=8
+cool,8,6,75.0%,semantic: 未尝试用冰箱(找现成凉物/其他歧义)=2
+heat,32,26,81.2%,semantic: 未尝试用微波炉=5; implicit: 放了微波炉但未启动(use)=1
+light,16,9,56.2%,semantic: 未尝试开台灯=7
+pick_place,16,10,62.5%,search: 撞满步数仍未找到/拿起目标物=4; loop: 动作高频重复(卡死)=2
+two_obj,16,11,68.8%,wrong_obj: 拿了别的物品=2; search: 撞满步数仍未找到/拿起目标物=2; loop: 动作高频重复(卡死)=1

@@ -1,0 +1,129 @@
+episode_id,task_id,task,task_type,success,episode_reward,n_steps,failure_mode,loop_ratio
+9d882380-318e-4ae9-bc5f-5a8f6920a1ed,0,clean some spatula and put it in diningtable,clean,False,0.0,50,semantic: 未尝试用水槽,0.48
+9d882380-318e-4ae9-bc5f-5a8f6920a1ed,1,clean some spatula and put it in diningtable,clean,True,10.0,6,,0.333
+9d882380-318e-4ae9-bc5f-5a8f6920a1ed,2,clean some spatula and put it in diningtable,clean,True,10.0,4,,0.25
+9d882380-318e-4ae9-bc5f-5a8f6920a1ed,3,clean some spatula and put it in diningtable,clean,True,10.0,11,,0.273
+9d882380-318e-4ae9-bc5f-5a8f6920a1ed,4,clean some spatula and put it in diningtable,clean,True,10.0,9,,0.222
+9d882380-318e-4ae9-bc5f-5a8f6920a1ed,5,clean some spatula and put it in diningtable,clean,True,10.0,11,,0.273
+9d882380-318e-4ae9-bc5f-5a8f6920a1ed,6,clean some spatula and put it in diningtable,clean,True,10.0,4,,0.25
+9d882380-318e-4ae9-bc5f-5a8f6920a1ed,7,clean some spatula and put it in diningtable,clean,True,10.0,10,,0.2
+4f0b5eda-9145-444b-b8fa-ac867e339ba6,8,cool some tomato and put it in garbagecan,cool,False,0.0,50,semantic: 未尝试用冰箱(找现成凉物/其他歧义),0.2
+4f0b5eda-9145-444b-b8fa-ac867e339ba6,9,cool some tomato and put it in garbagecan,cool,False,0.0,50,implicit: 用了冰箱但未关门(冷却未发生),0.22
+661a0371-161e-44e7-af81-2b89062214d0,10,put a cool tomato in countertop,cool,False,0.0,50,semantic: 未尝试用冰箱(找现成凉物/其他歧义),0.38
+661a0371-161e-44e7-af81-2b89062214d0,11,put a cool tomato in countertop,cool,False,0.0,50,semantic: 未尝试用冰箱(找现成凉物/其他歧义),0.44
+76c1045f-4e81-47fd-aa31-fec9bdf251fe,12,put a cool pot in diningtable,cool,False,0.0,50,semantic: 未尝试用冰箱(找现成凉物/其他歧义),0.44
+76c1045f-4e81-47fd-aa31-fec9bdf251fe,13,put a cool pot in diningtable,cool,False,0.0,50,implicit: 用了冰箱但未关门(冷却未发生),0.18
+8677ebb9-f6b0-4f6a-9c67-a502947d807d,14,put a cool tomato in countertop,cool,False,0.0,50,implicit: 用了冰箱但未关门(冷却未发生),0.28
+8677ebb9-f6b0-4f6a-9c67-a502947d807d,15,put a cool tomato in countertop,cool,False,0.0,50,semantic: 未尝试用冰箱(找现成凉物/其他歧义),0.38
+ab059abd-89d2-4a43-a993-7826618ec69e,16,cool some winebottle and put it in diningtable,cool,False,0.0,50,implicit: 用了冰箱但未关门(冷却未发生),0.18
+d24726bb-0b20-4951-8056-bacf2f4324a8,17,put a cool pot in diningtable,cool,False,0.0,50,implicit: 用了冰箱但未关门(冷却未发生),0.16
+d24726bb-0b20-4951-8056-bacf2f4324a8,18,put a cool pot in diningtable,cool,False,0.0,50,implicit: 用了冰箱但未关门(冷却未发生),0.16
+d24726bb-0b20-4951-8056-bacf2f4324a8,19,put a cool pot in diningtable,cool,False,0.0,50,implicit: 用了冰箱但未关门(冷却未发生),0.2
+4f0b5eda-9145-444b-b8fa-ac867e339ba6,20,cool some tomato and put it in garbagecan,cool,True,10.0,9,,0.222
+4f0b5eda-9145-444b-b8fa-ac867e339ba6,21,cool some tomato and put it in garbagecan,cool,True,10.0,6,,0.333
+4f0b5eda-9145-444b-b8fa-ac867e339ba6,22,cool some tomato and put it in garbagecan,cool,True,10.0,4,,0.25
+4f0b5eda-9145-444b-b8fa-ac867e339ba6,23,cool some tomato and put it in garbagecan,cool,True,10.0,11,,0.273
+4f0b5eda-9145-444b-b8fa-ac867e339ba6,24,cool some tomato and put it in garbagecan,cool,True,10.0,5,,0.2
+4f0b5eda-9145-444b-b8fa-ac867e339ba6,25,cool some tomato and put it in garbagecan,cool,True,10.0,4,,0.25
+661a0371-161e-44e7-af81-2b89062214d0,26,put a cool tomato in countertop,cool,True,10.0,7,,0.286
+661a0371-161e-44e7-af81-2b89062214d0,27,put a cool tomato in countertop,cool,True,10.0,6,,0.167
+661a0371-161e-44e7-af81-2b89062214d0,28,put a cool tomato in countertop,cool,True,10.0,13,,0.154
+661a0371-161e-44e7-af81-2b89062214d0,29,put a cool tomato in countertop,cool,True,10.0,7,,0.286
+661a0371-161e-44e7-af81-2b89062214d0,30,put a cool tomato in countertop,cool,True,10.0,4,,0.25
+661a0371-161e-44e7-af81-2b89062214d0,31,put a cool tomato in countertop,cool,True,10.0,10,,0.3
+68bbc36a-f89d-4673-aa4b-e134c72da1e7,32,cool some bread and put it in countertop,cool,True,10.0,7,,0.143
+68bbc36a-f89d-4673-aa4b-e134c72da1e7,33,cool some bread and put it in countertop,cool,True,10.0,4,,0.25
+68bbc36a-f89d-4673-aa4b-e134c72da1e7,34,cool some bread and put it in countertop,cool,True,10.0,12,,0.25
+68bbc36a-f89d-4673-aa4b-e134c72da1e7,35,cool some bread and put it in countertop,cool,True,10.0,7,,0.143
+68bbc36a-f89d-4673-aa4b-e134c72da1e7,36,cool some bread and put it in countertop,cool,True,10.0,7,,0.286
+68bbc36a-f89d-4673-aa4b-e134c72da1e7,37,cool some bread and put it in countertop,cool,True,10.0,4,,0.25
+68bbc36a-f89d-4673-aa4b-e134c72da1e7,38,cool some bread and put it in countertop,cool,True,10.0,20,,0.25
+68bbc36a-f89d-4673-aa4b-e134c72da1e7,39,cool some bread and put it in countertop,cool,True,10.0,6,,0.333
+76c1045f-4e81-47fd-aa31-fec9bdf251fe,40,put a cool pot in diningtable,cool,True,10.0,34,,0.176
+76c1045f-4e81-47fd-aa31-fec9bdf251fe,41,put a cool pot in diningtable,cool,True,10.0,6,,0.167
+76c1045f-4e81-47fd-aa31-fec9bdf251fe,42,put a cool pot in diningtable,cool,True,10.0,16,,0.25
+76c1045f-4e81-47fd-aa31-fec9bdf251fe,43,put a cool pot in diningtable,cool,True,10.0,5,,0.2
+76c1045f-4e81-47fd-aa31-fec9bdf251fe,44,put a cool pot in diningtable,cool,True,10.0,8,,0.25
+76c1045f-4e81-47fd-aa31-fec9bdf251fe,45,put a cool pot in diningtable,cool,True,10.0,6,,0.167
+8677ebb9-f6b0-4f6a-9c67-a502947d807d,46,put a cool tomato in countertop,cool,True,10.0,6,,0.333
+8677ebb9-f6b0-4f6a-9c67-a502947d807d,47,put a cool tomato in countertop,cool,True,10.0,9,,0.222
+8677ebb9-f6b0-4f6a-9c67-a502947d807d,48,put a cool tomato in countertop,cool,True,10.0,22,,0.182
+8677ebb9-f6b0-4f6a-9c67-a502947d807d,49,put a cool tomato in countertop,cool,True,10.0,5,,0.2
+8677ebb9-f6b0-4f6a-9c67-a502947d807d,50,put a cool tomato in countertop,cool,True,10.0,9,,0.111
+8677ebb9-f6b0-4f6a-9c67-a502947d807d,51,put a cool tomato in countertop,cool,True,10.0,6,,0.333
+ab059abd-89d2-4a43-a993-7826618ec69e,52,cool some winebottle and put it in diningtable,cool,True,10.0,6,,0.333
+ab059abd-89d2-4a43-a993-7826618ec69e,53,cool some winebottle and put it in diningtable,cool,True,10.0,4,,0.25
+ab059abd-89d2-4a43-a993-7826618ec69e,54,cool some winebottle and put it in diningtable,cool,True,10.0,7,,0.143
+ab059abd-89d2-4a43-a993-7826618ec69e,55,cool some winebottle and put it in diningtable,cool,True,10.0,6,,0.333
+ab059abd-89d2-4a43-a993-7826618ec69e,56,cool some winebottle and put it in diningtable,cool,True,10.0,12,,0.167
+ab059abd-89d2-4a43-a993-7826618ec69e,57,cool some winebottle and put it in diningtable,cool,True,10.0,6,,0.167
+ab059abd-89d2-4a43-a993-7826618ec69e,58,cool some winebottle and put it in diningtable,cool,True,10.0,9,,0.111
+d24726bb-0b20-4951-8056-bacf2f4324a8,59,put a cool pot in diningtable,cool,True,10.0,13,,0.154
+d24726bb-0b20-4951-8056-bacf2f4324a8,60,put a cool pot in diningtable,cool,True,10.0,11,,0.182
+d24726bb-0b20-4951-8056-bacf2f4324a8,61,put a cool pot in diningtable,cool,True,10.0,11,,0.273
+d24726bb-0b20-4951-8056-bacf2f4324a8,62,put a cool pot in diningtable,cool,True,10.0,34,,0.412
+d24726bb-0b20-4951-8056-bacf2f4324a8,63,put a cool pot in diningtable,cool,True,10.0,16,,0.312
+33b36569-c7c0-4e15-81aa-14c49eedab0c,64,look at alarmclock under the desklamp,light,False,0.0,50,semantic: 未尝试开台灯,0.4
+33b36569-c7c0-4e15-81aa-14c49eedab0c,65,look at alarmclock under the desklamp,light,False,0.0,50,semantic: 未尝试开台灯,0.22
+33b36569-c7c0-4e15-81aa-14c49eedab0c,66,look at alarmclock under the desklamp,light,True,10.0,3,,0.333
+33b36569-c7c0-4e15-81aa-14c49eedab0c,67,look at alarmclock under the desklamp,light,True,10.0,6,,0.167
+33b36569-c7c0-4e15-81aa-14c49eedab0c,68,look at alarmclock under the desklamp,light,True,10.0,4,,0.25
+33b36569-c7c0-4e15-81aa-14c49eedab0c,69,look at alarmclock under the desklamp,light,True,10.0,7,,0.143
+33b36569-c7c0-4e15-81aa-14c49eedab0c,70,look at alarmclock under the desklamp,light,True,10.0,6,,0.333
+33b36569-c7c0-4e15-81aa-14c49eedab0c,71,look at alarmclock under the desklamp,light,True,10.0,10,,0.2
+a22d572b-be75-486c-9c03-fa06d7503972,72,examine the pillow with the desklamp,light,True,10.0,8,,0.25
+a22d572b-be75-486c-9c03-fa06d7503972,73,examine the pillow with the desklamp,light,True,10.0,10,,0.2
+a22d572b-be75-486c-9c03-fa06d7503972,74,examine the pillow with the desklamp,light,True,10.0,6,,0.167
+a22d572b-be75-486c-9c03-fa06d7503972,75,examine the pillow with the desklamp,light,True,10.0,18,,0.167
+a22d572b-be75-486c-9c03-fa06d7503972,76,examine the pillow with the desklamp,light,True,10.0,7,,0.143
+a22d572b-be75-486c-9c03-fa06d7503972,77,examine the pillow with the desklamp,light,True,10.0,4,,0.25
+a22d572b-be75-486c-9c03-fa06d7503972,78,examine the pillow with the desklamp,light,True,10.0,7,,0.143
+a22d572b-be75-486c-9c03-fa06d7503972,79,examine the pillow with the desklamp,light,True,10.0,11,,0.182
+b0fe53f7-4418-4465-b1bb-69bdfd5c8bc9,80,put some egg on microwave,pick_place,False,0.0,50,loop: 动作高频重复(卡死),0.38
+b0fe53f7-4418-4465-b1bb-69bdfd5c8bc9,81,put some egg on microwave,pick_place,False,0.0,50,wrong_obj: 拿了别的物品,0.36
+b0fe53f7-4418-4465-b1bb-69bdfd5c8bc9,82,put some egg on microwave,pick_place,True,10.0,9,,0.222
+b0fe53f7-4418-4465-b1bb-69bdfd5c8bc9,83,put some egg on microwave,pick_place,True,10.0,18,,0.333
+b0fe53f7-4418-4465-b1bb-69bdfd5c8bc9,84,put some egg on microwave,pick_place,True,10.0,4,,0.25
+b0fe53f7-4418-4465-b1bb-69bdfd5c8bc9,85,put some egg on microwave,pick_place,True,10.0,12,,0.333
+b0fe53f7-4418-4465-b1bb-69bdfd5c8bc9,86,put some egg on microwave,pick_place,True,10.0,6,,0.333
+b0fe53f7-4418-4465-b1bb-69bdfd5c8bc9,87,put some egg on microwave,pick_place,True,10.0,10,,0.3
+247602e1-c72f-4162-9e1a-8835ebc01130,88,put two watch in dresser,two_obj,False,0.0,50,loop: 动作高频重复(卡死),0.5
+4105631f-1009-4dec-9055-6581967af972,89,find two tissuebox and put them in toilet,two_obj,False,0.0,50,wrong_obj: 拿了别的物品,0.14
+4105631f-1009-4dec-9055-6581967af972,90,find two tissuebox and put them in toilet,two_obj,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.28
+6c2d92ca-25a2-406b-858d-244f9e2f96d3,91,put two toiletpaper in drawer,two_obj,False,0.0,50,loop: 动作高频重复(卡死),0.34
+c6406a0b-fef0-40a1-a7d2-b648a5623d27,92,put two book in desk,two_obj,False,0.0,50,delivery: 拿放完成但任务未判成功(位置/状态不对),0.38
+c6406a0b-fef0-40a1-a7d2-b648a5623d27,93,put two book in desk,two_obj,False,0.0,50,wrong_obj: 拿了别的物品,0.32
+c6406a0b-fef0-40a1-a7d2-b648a5623d27,94,put two book in desk,two_obj,False,0.0,50,search: 撞满步数仍未找到/拿起目标物,0.3
+c8868fc1-7729-41e1-b0d2-9190dfd35e40,95,put two book in desk,two_obj,False,0.0,50,delivery: 拿放完成但任务未判成功(位置/状态不对),0.38
+c8868fc1-7729-41e1-b0d2-9190dfd35e40,96,put two book in desk,two_obj,False,0.0,50,loop: 动作高频重复(卡死),0.5
+c8868fc1-7729-41e1-b0d2-9190dfd35e40,97,put two book in desk,two_obj,False,0.0,50,wrong_obj: 拿了别的物品,0.42
+c8868fc1-7729-41e1-b0d2-9190dfd35e40,98,put two book in desk,two_obj,False,0.0,50,wrong_obj: 拿了别的物品,0.3
+247602e1-c72f-4162-9e1a-8835ebc01130,99,put two watch in dresser,two_obj,True,10.0,8,,0.25
+247602e1-c72f-4162-9e1a-8835ebc01130,100,put two watch in dresser,two_obj,True,10.0,6,,0.167
+247602e1-c72f-4162-9e1a-8835ebc01130,101,put two watch in dresser,two_obj,True,10.0,6,,0.333
+247602e1-c72f-4162-9e1a-8835ebc01130,102,put two watch in dresser,two_obj,True,10.0,7,,0.143
+247602e1-c72f-4162-9e1a-8835ebc01130,103,put two watch in dresser,two_obj,True,10.0,6,,0.333
+247602e1-c72f-4162-9e1a-8835ebc01130,104,put two watch in dresser,two_obj,True,10.0,4,,0.25
+247602e1-c72f-4162-9e1a-8835ebc01130,105,put two watch in dresser,two_obj,True,10.0,12,,0.25
+4105631f-1009-4dec-9055-6581967af972,106,find two tissuebox and put them in toilet,two_obj,True,10.0,8,,0.25
+4105631f-1009-4dec-9055-6581967af972,107,find two tissuebox and put them in toilet,two_obj,True,10.0,27,,0.222
+4105631f-1009-4dec-9055-6581967af972,108,find two tissuebox and put them in toilet,two_obj,True,10.0,9,,0.222
+4105631f-1009-4dec-9055-6581967af972,109,find two tissuebox and put them in toilet,two_obj,True,10.0,9,,0.222
+4105631f-1009-4dec-9055-6581967af972,110,find two tissuebox and put them in toilet,two_obj,True,10.0,8,,0.125
+4105631f-1009-4dec-9055-6581967af972,111,find two tissuebox and put them in toilet,two_obj,True,10.0,7,,0.286
+6c2d92ca-25a2-406b-858d-244f9e2f96d3,112,put two toiletpaper in drawer,two_obj,True,10.0,17,,0.235
+6c2d92ca-25a2-406b-858d-244f9e2f96d3,113,put two toiletpaper in drawer,two_obj,True,10.0,6,,0.167
+6c2d92ca-25a2-406b-858d-244f9e2f96d3,114,put two toiletpaper in drawer,two_obj,True,10.0,4,,0.25
+6c2d92ca-25a2-406b-858d-244f9e2f96d3,115,put two toiletpaper in drawer,two_obj,True,10.0,7,,0.143
+6c2d92ca-25a2-406b-858d-244f9e2f96d3,116,put two toiletpaper in drawer,two_obj,True,10.0,4,,0.25
+6c2d92ca-25a2-406b-858d-244f9e2f96d3,117,put two toiletpaper in drawer,two_obj,True,10.0,7,,0.143
+6c2d92ca-25a2-406b-858d-244f9e2f96d3,118,put two toiletpaper in drawer,two_obj,True,10.0,9,,0.111
+c6406a0b-fef0-40a1-a7d2-b648a5623d27,119,put two book in desk,two_obj,True,10.0,6,,0.167
+c6406a0b-fef0-40a1-a7d2-b648a5623d27,120,put two book in desk,two_obj,True,10.0,7,,0.143
+c6406a0b-fef0-40a1-a7d2-b648a5623d27,121,put two book in desk,two_obj,True,10.0,7,,0.143
+c6406a0b-fef0-40a1-a7d2-b648a5623d27,122,put two book in desk,two_obj,True,10.0,15,,0.267
+c6406a0b-fef0-40a1-a7d2-b648a5623d27,123,put two book in desk,two_obj,True,10.0,6,,0.167
+c8868fc1-7729-41e1-b0d2-9190dfd35e40,124,put two book in desk,two_obj,True,10.0,4,,0.25
+c8868fc1-7729-41e1-b0d2-9190dfd35e40,125,put two book in desk,two_obj,True,10.0,17,,0.176
+c8868fc1-7729-41e1-b0d2-9190dfd35e40,126,put two book in desk,two_obj,True,10.0,11,,0.182
+c8868fc1-7729-41e1-b0d2-9190dfd35e40,127,put two book in desk,two_obj,True,10.0,7,,0.286
