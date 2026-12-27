@@ -1,0 +1,49 @@
+{
+  "prefixes": 72,
+  "complete_prefixes": 72,
+  "branches_total": 1152,
+  "replay_ok": true,
+  "split_counts": {
+    "search": 24,
+    "select": 24,
+    "buy": 24
+  },
+  "by_kind": {
+    "search": {
+      "n": 24,
+      "mean_won_a": 0.7083333333333334,
+      "mean_won_b": 0.7083333333333334,
+      "mean_gap_won": 0.0,
+      "mean_gap_score": 0.0,
+      "mixed_pairs": 0,
+      "all_success_pairs": 17,
+      "all_fail_pairs": 7
+    },
+    "select": {
+      "n": 24,
+      "mean_won_a": 0.75,
+      "mean_won_b": 0.0,
+      "mean_gap_won": 0.75,
+      "mean_gap_score": 0.5314781746031746,
+      "mixed_pairs": 18,
+      "all_success_pairs": 0,
+      "all_fail_pairs": 6
+    },
+    "buy": {
+      "n": 24,
+      "mean_won_a": 0.041666666666666664,
+      "mean_won_b": 0.6197916666666666,
+      "mean_gap_won": -0.578125,
+      "mean_gap_score": -0.22766955266955266,
+      "mixed_pairs": 14,
+      "all_success_pairs": 1,
+      "all_fail_pairs": 9
+    }
+  },
+  "cost": {
+    "environment_steps_including_replay": 5845,
+    "policy_steps": 3541,
+    "prompt_tokens": 5606664,
+    "response_tokens": 303730
+  }
+}

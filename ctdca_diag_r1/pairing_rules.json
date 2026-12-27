@@ -1,0 +1,10 @@
+{
+  "rule_hash": "b774874c0bb19c2f7e149f73d704b8b39775ce3fabfba5f234315e5453c0b360",
+  "rules": {
+    "search": "step 0; a = policy output (must parse); b = independent resample of the same prompt that parses and differs from a",
+    "select": "first search-results state with >=2 ASIN clickables where the policy clicks an ASIN; a = policy click; b = seeded random other ASIN",
+    "buy": "first item page offering buy now and back to search; a = click[buy now]; b = click[back to search]"
+  },
+  "seed": 20261227,
+  "env_seed": 0
+}

@@ -1,0 +1,380 @@
+{
+  "all_ok": true,
+  "rows": [
+    {
+      "prefix_id": "e516fa2f354e01acd0bd76cf855d661dee0eab71da3813756b220910e4b6f97c",
+      "kind": "search",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "be2eaccda6622417896b55e0917884378ef221bf2fe5abd3fe0bfc113f1983ac"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "be2eaccda6622417896b55e0917884378ef221bf2fe5abd3fe0bfc113f1983ac"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "efef583ab43bff96e2d17509c6607d4c9fde2f4872c1c7f4b13c3fe1c9741e78",
+        "efef583ab43bff96e2d17509c6607d4c9fde2f4872c1c7f4b13c3fe1c9741e78"
+      ]
+    },
+    {
+      "prefix_id": "33a8d2aebfc9f1ab83aecfae1acfb7f6372c48488ecd3122112bfec59cad6fde",
+      "kind": "search",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "6ee92f2ec2a56a9e44d55355aa1df7ccfaa1e86d3d4156c31c0c6dfbd53b39f7"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "6ee92f2ec2a56a9e44d55355aa1df7ccfaa1e86d3d4156c31c0c6dfbd53b39f7"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "da24fc09a116a9b78e46ee1a884eef3bf6db05370b742d370616d0181dd27506",
+        "da24fc09a116a9b78e46ee1a884eef3bf6db05370b742d370616d0181dd27506"
+      ]
+    },
+    {
+      "prefix_id": "b0826733e1e2700b23c4487c6b1d9dccb3e86a95db4284a9798536e6fff774d7",
+      "kind": "search",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "00c328198357f0d92bbbdb50dcee8c8e52ec1fbad2541342c1062d4bef88dd26"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "00c328198357f0d92bbbdb50dcee8c8e52ec1fbad2541342c1062d4bef88dd26"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "f94f9b1e7a6eeba0178682e5e3ddf6ef043dd0d2004cfecef4c398d9280d9804",
+        "f94f9b1e7a6eeba0178682e5e3ddf6ef043dd0d2004cfecef4c398d9280d9804"
+      ]
+    },
+    {
+      "prefix_id": "317e2473247a15e66fac0c3296161dc3ae1305c42749a3d1ffa02118789aa210",
+      "kind": "search",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "6d830614c9ed209ab06cb41d0c478be5a333e60cfaf2ef7bb2dd53c5a0a9dfd8"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "6d830614c9ed209ab06cb41d0c478be5a333e60cfaf2ef7bb2dd53c5a0a9dfd8"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "e8beb7070441209d1c622c52cb60602c57f1f89642c0bcc7ea75d0b96f2a19b3",
+        "e8beb7070441209d1c622c52cb60602c57f1f89642c0bcc7ea75d0b96f2a19b3"
+      ]
+    },
+    {
+      "prefix_id": "e725b5ba65e0dfdb209ecbaad94a1fb9ea6344faeda004cf8a917b6299f4b7be",
+      "kind": "search",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "5d18ab998e88c13155e8a517ddb37412d45f0170389640ea12d4188aa7c3f9c4"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "5d18ab998e88c13155e8a517ddb37412d45f0170389640ea12d4188aa7c3f9c4"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "3bcbd947bd5c0ad0a8839349e02d2c683777651878bc0f04313d04b6fd0f94f7",
+        "3bcbd947bd5c0ad0a8839349e02d2c683777651878bc0f04313d04b6fd0f94f7"
+      ]
+    },
+    {
+      "prefix_id": "a5abde55d9c8ae541c53a3857112f232103d0fa5cf9f50b19e8995b5867ecc2c",
+      "kind": "select",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "feafd3edfed46e1b0e024ead2da373981a2317b0c2f16534995bfdd3503a56d9"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "feafd3edfed46e1b0e024ead2da373981a2317b0c2f16534995bfdd3503a56d9"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "072f752ee0069231a5549e0bb2a3097b90295d151d0db43d65f3da28d8ba372d",
+        "072f752ee0069231a5549e0bb2a3097b90295d151d0db43d65f3da28d8ba372d"
+      ]
+    },
+    {
+      "prefix_id": "3310dc74be4a8bd3ed774efcfb6c4fe58842af0827aea5cc8d83fa63d7564ec3",
+      "kind": "select",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "c9fab61da9bd22369df820a1971f66a44bba952d5e77e764f0a20ac7676cbbed"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "c9fab61da9bd22369df820a1971f66a44bba952d5e77e764f0a20ac7676cbbed"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "6ad989924bcca343cd4c43fa86373173e05c52d87a4e6eeee9f1c08f4a81ca56",
+        "6ad989924bcca343cd4c43fa86373173e05c52d87a4e6eeee9f1c08f4a81ca56"
+      ]
+    },
+    {
+      "prefix_id": "21edd854d3ce6114328dcc8b2cbc8ee61a34b3d0920b777e132004540c6d727a",
+      "kind": "select",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "c1fef005c1df7bdbd9a3375e3454e28cb15b8607dda1c4f0892df2bf2c08479f"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "c1fef005c1df7bdbd9a3375e3454e28cb15b8607dda1c4f0892df2bf2c08479f"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "d3c0198d42fc513c1901356dca66283d988bc213d09579147fb1ea7062adedee",
+        "d3c0198d42fc513c1901356dca66283d988bc213d09579147fb1ea7062adedee"
+      ]
+    },
+    {
+      "prefix_id": "7dd53213dfb63c14e343e714ef5202abce5d1b7f547d7595fad2d2be9bb0679c",
+      "kind": "select",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "a53404de9b81c2cc75e2eb5b66fba4aef4d87e49ba42966331d6e77c2f4faae0"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "a53404de9b81c2cc75e2eb5b66fba4aef4d87e49ba42966331d6e77c2f4faae0"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "a6bd80aa3ecd736874cc5408bcbb6b43759b7a4874472063d59b6879cb104906",
+        "a6bd80aa3ecd736874cc5408bcbb6b43759b7a4874472063d59b6879cb104906"
+      ]
+    },
+    {
+      "prefix_id": "1233c059c6a07c64bec6699ed514ede2b8b044ac922b47f8f36b3e67726b6c3a",
+      "kind": "select",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "042e6ffa761910d7920b0d7444840506321f46c9307b4b3335489a06f5bc230a"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "042e6ffa761910d7920b0d7444840506321f46c9307b4b3335489a06f5bc230a"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "b2cb1886a82393ac390e7a1c6e5cb77e2937955e5f5918bfef940168b9409ea0",
+        "b2cb1886a82393ac390e7a1c6e5cb77e2937955e5f5918bfef940168b9409ea0"
+      ]
+    },
+    {
+      "prefix_id": "bba7176b15c035962c86038d1e20485cc66b310573dae3e2e266c657ce80d8ad",
+      "kind": "buy",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "dd33817354c813b4fcdb425b0f922c93d1b69869a1226ad9f1a6e4f4b4a6d315"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "dd33817354c813b4fcdb425b0f922c93d1b69869a1226ad9f1a6e4f4b4a6d315"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "5d9a1e53faebe7fb416bcd28e5884a9d987b131deef2e163fda3c25ee91ada88",
+        "5d9a1e53faebe7fb416bcd28e5884a9d987b131deef2e163fda3c25ee91ada88"
+      ]
+    },
+    {
+      "prefix_id": "b43720989d86bd5056aa5e536d01ad4a03c01bde3162e6bd2affd2114d12006c",
+      "kind": "buy",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "52e3c1f8873078eca543969a353c0cb4d23c68fb66b28489cdefbc04b4b3b4ee"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "52e3c1f8873078eca543969a353c0cb4d23c68fb66b28489cdefbc04b4b3b4ee"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "0f6bb59ec118c5eb114399aa9fd47ecd80708337d7fc104f277e3bb9c6ddefc7",
+        "0f6bb59ec118c5eb114399aa9fd47ecd80708337d7fc104f277e3bb9c6ddefc7"
+      ]
+    },
+    {
+      "prefix_id": "46e28c23893a26308ff099313f0480a467fd4b7cda3aad6694150945e8d27f88",
+      "kind": "buy",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "769dcdc8eafc27877d3e0cb85894552f2db387fca40629f979beb67c8d824a2f"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "769dcdc8eafc27877d3e0cb85894552f2db387fca40629f979beb67c8d824a2f"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "087bf45715fb7f97b7bd2bc630ec5d34b044f9edcf3d4f0d914f402a7e22484f",
+        "087bf45715fb7f97b7bd2bc630ec5d34b044f9edcf3d4f0d914f402a7e22484f"
+      ]
+    },
+    {
+      "prefix_id": "c68f034b00e8f4c178e549b1bc180ea8b2de4e54437e662420d3e33c5c977ebb",
+      "kind": "buy",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "252455d9f1379f0fd333b4a8cc90f41cf9466b6baf44542d8522766e0b5dc7a6"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "252455d9f1379f0fd333b4a8cc90f41cf9466b6baf44542d8522766e0b5dc7a6"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "87e7b182b3d14d98542cc84831b57a5b5a4b691b06f8d31f84ca0622724cee39",
+        "87e7b182b3d14d98542cc84831b57a5b5a4b691b06f8d31f84ca0622724cee39"
+      ]
+    },
+    {
+      "prefix_id": "bb16f85011d2ec699e517aaaab0ef8e9f18a44e21311208375338c40c97e3dda",
+      "kind": "buy",
+      "ok": true,
+      "replay": [
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "8017ab64e6da94b069725c83d532aa3315c7d488e026d4175183255c6a1fe6d6"
+        },
+        {
+          "hash_ok": true,
+          "available_ok": true,
+          "prompt_ok": true,
+          "budget_ok": true,
+          "post_hash": "8017ab64e6da94b069725c83d532aa3315c7d488e026d4175183255c6a1fe6d6"
+        }
+      ],
+      "arm_a_post_hashes": [
+        "7a5a93273627bc956253437f5b49f079d775b84e2b072d0cd841b48ab6674a44",
+        "7a5a93273627bc956253437f5b49f079d775b84e2b072d0cd841b48ab6674a44"
+      ]
+    }
+  ]
+}
