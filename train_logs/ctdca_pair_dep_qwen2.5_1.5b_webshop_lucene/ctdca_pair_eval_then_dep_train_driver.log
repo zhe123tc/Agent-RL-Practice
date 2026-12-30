@@ -1,0 +1,18 @@
+START 12-29 14:27:41
+EVAL ctdca_pair_qwen2.5_1.5b_webshop_lucene_eval_seed0 12-29 14:27:41
+EVAL_DONE ctdca_pair_qwen2.5_1.5b_webshop_lucene_eval_seed0 exit=0 12-29 14:36:31 'val/success_rate': 0.3125
+EVAL ctdca_pair_qwen2.5_1.5b_webshop_lucene_eval_seed1 12-29 14:36:31
+EVAL_DONE ctdca_pair_qwen2.5_1.5b_webshop_lucene_eval_seed1 exit=0 12-29 14:44:40 'val/success_rate': 0.34375
+EVAL ctdca_pair_qwen2.5_1.5b_webshop_lucene_eval_seed500 12-29 14:44:40
+EVAL_DONE ctdca_pair_qwen2.5_1.5b_webshop_lucene_eval_seed500 exit=0 12-29 14:52:47 'val/success_rate': 0.3515625
+TRAIN ctdca_pair_dep_qwen2.5_1.5b_webshop_lucene attempt=1 log=/home/zhenghaoqi.zhq/logs/ctdca_pair_dep_qwen2.5_1.5b_webshop_lucene.log 12-29 14:52:47
+TRAIN_DONE exit=0 last_step=150 attempt=1 12-30 04:49:04
+MERGED ctdca_pair_dep_qwen2.5_1.5b_webshop_lucene -> /dev/shm/ctdca_pair_dep_webshop_merged_step_150 12-30 04:49:29
+EVAL ctdca_pair_dep_qwen2.5_1.5b_webshop_lucene_eval_seed0 12-30 04:49:29
+EVAL_DONE ctdca_pair_dep_qwen2.5_1.5b_webshop_lucene_eval_seed0 exit=0 12-30 04:58:26 'val/success_rate': 0.59375
+EVAL ctdca_pair_dep_qwen2.5_1.5b_webshop_lucene_eval_seed1 12-30 04:58:26
+EVAL_DONE ctdca_pair_dep_qwen2.5_1.5b_webshop_lucene_eval_seed1 exit=0 12-30 05:06:50 'val/success_rate': 0.65625
+EVAL ctdca_pair_dep_qwen2.5_1.5b_webshop_lucene_eval_seed500 12-30 05:06:50
+EVAL_DONE ctdca_pair_dep_qwen2.5_1.5b_webshop_lucene_eval_seed500 exit=0 12-30 05:15:03 'val/success_rate': 0.5390625
+STORED /data/oss_bucket_0/zhq_graphgpo_runs/merged_step_150_ctdca_pair_dep_webshop
+ALL DONE 12-30 05:15:13

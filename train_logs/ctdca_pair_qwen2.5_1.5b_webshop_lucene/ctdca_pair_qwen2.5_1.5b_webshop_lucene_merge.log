@@ -1,0 +1,13 @@
+[AMP INFO][Frontend.cpp:463][1798483627:650427]Will allocate GPU resource for pid 427000
+[AMP INFO][Frontend.cpp:915][1798483632:290917]******************************************************
+[AMP INFO][Frontend.cpp:916][1798483632:291262]Start to allocate GPU resource for pid 427000, it may
+[AMP INFO][Frontend.cpp:917][1798483632:291555]take some time, please wait...
+[AMP INFO][Frontend.cpp:918][1798483632:291835]******************************************************
+[AMP INFO][Frontend.cpp:857][1798483634:792461]GPU resource obtained!
+[AMP INFO][Frontend.cpp:867][1798483634:792892]GPU device allocated is 6,7
+[AMP INFO][Frontend.cpp:907][1798483634:793173]Final allocation is 6,7
+Got device mesh tensor([0, 1], dtype=torch.int32), mesh_dim_names ('fsdp',)
+Processing model shards with 2 (2,) in total
+Loading 2 FSDP shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading 2 FSDP shards:  50%|█████     | 1/2 [00:02<00:02,  2.25s/it]Loading 2 FSDP shards: 100%|██████████| 2/2 [00:07<00:00,  3.74s/it]Loading 2 FSDP shards: 100%|██████████| 2/2 [00:07<00:00,  3.52s/it]
+Saving model to /dev/shm/ctdca_pair_webshop_merged_step_150
+Saving tokenizer to /dev/shm/ctdca_pair_webshop_merged_step_150

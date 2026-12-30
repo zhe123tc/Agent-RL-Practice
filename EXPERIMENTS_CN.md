@@ -1,6 +1,6 @@
 # verl-agent 实验记录
 
-> 截至 2026-12-07。数据来自 `~/logs/` 下的训练/评测日志与 `/data/oss_bucket_0/zhq_graphgpo_runs/` 下的产物，逐项核对过；标注"推断"的是没有直接证据的判断。
+> 截至 2026-12-30。数据来自 `~/logs/` 下的训练/评测日志与 `/data/oss_bucket_0/zhq_graphgpo_runs/` 下的产物，逐项核对过；标注"推断"的是没有直接证据的判断。
 
 ## 1. 概览
 
@@ -55,6 +55,7 @@ ALFWorld 全部实验在 `verl-agent` 下运行。WebShop 因需要 pyserini/Luc
 | `ctdca_facts.py`、`ctdca.py` | CTDCA：状态事实抽取、依赖图、反向信用传播 |
 | `ctdca_memory.py` | CTDCA 二期：状态签名、历史经验势能 Φ_M、读取必要性反事实表 |
 | `ctdca_offline/` | CTDCA 离线验证（统计、校验、单元测试） |
+| `ctdca_pair/` | 新版 CTDCA（WebShop）：`detect.py` 决策点与候选对、`resume.py`/`replay_actor.py` 前缀重放与强制候选续跑、`credit.py` 配对信用与段权重、`deps.py` 依赖子图特征、`features.py`/`memory.py` 预测器与历史库、`adapter.py` 接入 trainer |
 | `offline_retrieval/` | 历史检索离线实验 stage0–6 |
 | `pjt_audit.py`、`paired_flips.py`、`compare_advantages.py`、`merge_branches.py`、`visualize_task.py` | 分析与可视化脚本 |
 | `writing-block.md` | 设计笔记 |
@@ -66,6 +67,7 @@ ALFWorld 全部实验在 `verl-agent` 下运行。WebShop 因需要 pyserini/Luc
 - **子目标辅助优势 V1/V2**：在 GraphGPO 优势上叠加门控的子目标项 `λ_k·ρ_j·clip(ΔQ_j)·p_jt`，λ_k 从 0.1（≤30 步）线性升到 1.0（80 步）；依赖两张离线表：M_V 证据表 `mv_table.pkl` 与反事实分支表 `stage2_branches.jsonl`（V1）/ `stage2_branches_merged.jsonl`（V2，扩大覆盖）。
 - **CTDCA**：从环境状态差分抽事实，按动作读取集建依赖图，信用 `C_i = b_i + γ_d·Σ w_ij·max(C_j,0)`（γ_d=0.9），组内按步位归一化得 A_dep，`A_total = A_base + 0.5·A_dep`，A_base 取 GraphGPO。目标规格（任务类型、目标物、目的地、可移动容器、开关、是否需切开）取自每个游戏文件旁的 `traj_data.json`（`task_type`、`pddl_params`），读不到时才用 `subgoal_predicates.classify_task` 从任务文本解析（不提取可移动容器）。这是环境自带的标注，智能体在交互中只看到任务描述。
 - **CTDCA 二期**（设计笔记第 6 节、4.3 节）：在一期上叠加两项。① 历史经验势能：状态签名 x =（任务类型，剩余子目标位置，手持物角色，所在位置角色，灯是否亮），按签名统计历史成功率得 `Φ_M(x) = (α·μ0 + k)/(α + n)`（α=2，每步衰减 0.98），`r_i^mem = Φ_M(x_{i+1}) − Φ_M(x_i)` 作为额外种子加进 `b_i`（λ_m=1.0）；只查询当前批次之前的经验，算完信用再入库。② 反事实校准：按（事实属性，事实种类，消费动作）统计"读取被满足 / 未满足"两臂下动作被环境接受的比例，两臂样本都够时，未满足臂几乎总能成功（≤0.1）判 verified（推断读取升为满置信度），常能成功（≥0.5）判 refuted（不建边）。`memory.enable=False` 或 `λ_m=0` 时与一期逐值一致。
+- **新版 CTDCA**（`ctdca_pair/`，设计文档 `~/ctdca_r1_diagnosis/CTDCA_新版方法设计.docx`，与前三版不同，不建反向传播图）：在 WebShop 商品页上取"购买 / 返回搜索"或"选目标选项 / 直接购买"为候选对，用阶段 2 重放前缀、强制另一候选并续跑得到两臂回报差 D，与历史逻辑回归的预测 m = f_φ(S, p, yc) − yc 合成校正差 δ = m + (D − m)/u（u 为配对概率），再按候选概率 p 和续跑概率 ρ 分配到前缀、两条命令与两段续跑上。细节、两次运行与结果见 6.2。
 
 ## 4. 公共训练配置
 
@@ -290,6 +292,52 @@ GraphGPO 与 GraphHCA 的第 35–45 步数值未抽取。读法：
 | 11-24 | `graphgpo_webshop_eval_trajs.log`（评测循环中记录轨迹） |
 | 11-28 | `graphhca_qwen2.5_1.5b_webshop.log`、`graphhca_webshop_eval.log` |
 
+### 6.1 12-08 之后的 WebShop 实验（Lucene 引擎）
+
+配置同上：16 任务 × 8 = 128 局/步，lr 1e-6，KL loss 0.01，每局最多 15 步，150 步，训练种子 0（除注明外）。评测脚本 `eval_webshop_qwen2.5_1.5b.sh`，128 局，评测种子只换题目、不换模型（见 8.2）。成功率与连续得分都来自各评测日志的最后一行。
+
+| 方法 | 训练验证@150 | 评测 seed 0 / 1 / 500 | 均值 | 存档目录（`checkpoints/` 下） | 日志（`~/logs/`） |
+|---|---|---|---|---|---|
+| GraphGPO（Lucene） | 0.812 | 0.734 / 0.773 / 0.781 | 0.763 | `graphgpo_qwen2.5_1.5b_webshop_lucene` | 评测 12-15：`graphgpo_qwen2.5_1.5b_webshop_eval_seed{1,500}.log`（seed 0 见上表） |
+| GraphGPO（训练种子 1） | 0.820 | 0.781 / 0.813 / 0.742 | 0.779 | `graphgpo_seed1_qwen2.5_1.5b_webshop` | `graphgpo_seed1_qwen2.5_1.5b_webshop{,_eval_seed0,_eval_seed1,_eval_seed500}.log` |
+| GraphHCA | 0.828 | 0.727 / — / — | — | `graphhca_qwen2.5_1.5b_webshop_lucene` | 11-28（见上表），未补种子 1、500 |
+| HGPO | 0.742 | 0.734 / 0.742 / 0.734 | 0.737 | `hgpo_qwen2.5_1.5b_webshop` | `hgpo_qwen2.5_1.5b_webshop.log`、`hgpo_qwen2.5_1.5b_webshop_eval_seed{0,1,500}.log` |
+| Unified CTDCA | —（训练日志不在 `~/logs`） | 0.719 / 0.719 / 0.711 | 0.716 | `ctdca_unified_qwen2.5_1.5b_webshop_lucene` | `ctdca_unified_qwen2.5_1.5b_webshop_lucene_eval_seed{0,1,500}.log` |
+| CTDCA | 0.727 | 0.672 / 0.742 / 0.680 | 0.698 | `ctdca_qwen2.5_1.5b_webshop_lucene` | `ctdca_qwen2.5_1.5b_webshop_lucene.log`、`ctdca_qwen2.5_1.5b_webshop_eval{,_seed1,_seed500}.log` |
+| GRPO | 0.711 | 0.703 / 0.688 / 0.695 | 0.695 | `grpo_qwen2.5_1.5b_webshop_lucene` | `grpo_qwen2.5_1.5b_webshop_lucene.log`、`grpo_qwen2.5_1.5b_webshop_lucene_eval_seed{0,1,500}.log` |
+| **ctdca_pair_dep**（新版 CTDCA，含依赖子图特征） | 0.680 | 0.594 / 0.656 / 0.539 | 0.596 | `ctdca_pair_dep_qwen2.5_1.5b_webshop_lucene` | 12-29 至 12-30：`ctdca_pair_dep_qwen2.5_1.5b_webshop_lucene.log`、`..._eval_seed{0,1,500}.log` |
+| ctdca_pair（新版 CTDCA，仅目标字段） | 0.328 | 0.313 / 0.344 / 0.352 | 0.336 | `ctdca_pair_qwen2.5_1.5b_webshop_lucene` | 12-28 至 12-29：`ctdca_pair_qwen2.5_1.5b_webshop_lucene_{step0-51,resume7,resume8}.log`、`..._eval_seed{0,1,500}.log` |
+
+GraphGPO 两个训练种子的三种子均值分别为 0.763 与 0.779，说明这套配置下 GraphGPO 在 WebShop 上的结果稳定。HGPO、Unified CTDCA、GRPO、CTDCA 四个方法落在 0.70–0.74，彼此差距在评测种子波动范围内。新版 CTDCA 两次运行见 6.2。
+
+### 6.2 新版 CTDCA：配对反事实信用（`recipe/GraphGPO/ctdca_pair/`）
+
+设计文档：`~/ctdca_r1_diagnosis/CTDCA_新版方法设计.docx`（同目录有提取的文本）。训练脚本 `run_qwen2.5_1.5b_webshop_train_ctdca_pair.sh`，`algorithm.adv_estimator=ctdca_pair`，`u0=0.2`，预测器 `min_records=20`、`C=1.0`。
+
+**方法**。每条轨迹开局随机抽一种决策类型（config 或 switch），第一个"自然动作属于候选对且响应含 `<think>`"的位置为决策点。switch 对：c = `click[buy now]`，r = `click[back to search]`；config 对：c = `click[<目标选项>]`，r = `click[buy now]`。p = σ(lp_r − lp_c)，u = max(p, u0)。两阶段 rollout：阶段 1 自然 rollout 并记录决策点；阶段 2 按 env_seed 重建 WebShop 环境、重放前缀、校验决策 prompt 与自然轨迹逐字一致，强制执行另一候选，再用当前策略续跑到结束，得到 yc、yr。自然抽到 r 必补跑 c；自然抽到 c 以概率 η = (u − p)/(1 − p) 补跑 r；未命中的轨迹按普通样本更新。预测器 f_φ 为 L2 逻辑回归（sklearn），输入 S + p + yc，按 1/u 加权，记录不足 20 条或标签只有一类时输出 0.5；历史库 `pair_memory/pairs.jsonl` 只追加配对记录，每步重新拟合并保存 `predictor.pkl`，本轮预测用上一步的模型。信用：m = f − yc，D = yr − yc，δ = m + (D − m)/u（配对）或 m（未配对）；b 为同组其他自然轨迹的成功率；段权重 prefix = B、cmd_c = (1−p)(B − pδ)、cmd_r = p(B + (1−p)δ)、cont_c = (1−ρ)(yc − b)、cont_r = ρ(yr − b)，其中 B = yc − b + ρD，ρ = p/u（未配对时 ρ = 0）。另一臂的命令作为虚拟样本进入 batch，权重取对应 cmd 项。命中轨迹用段权重替换原优势，未命中轨迹用 GRPO 优势。
+
+**两次运行**。
+
+- `ctdca_pair`（12-28 至 12-29）：预测器只用目标字段（决策类型、`target_selected`、`missing_count`、步号、剩余预算）加 p、yc，不含依赖子图特征。原因是实现时漏掉了设计文档第 1、3 节；发现后决定跑完，作为"仅目标字段"对照。运行不顺利：第 51–54 步因 replay 的 goal 对应关系错误重跑，之后从 step 50 续训，续训后数据顺序与前 50 步不同；micro batch 从 8/16/16 调到 4/8/8，vLLM util 从 0.6 调到 0.5；pair_memory 中移除了 53 条未配对记录；step 101 起 replay server 改为每步重建（见 8.2）。训练验证 step 100 为 0.680，step 150 跌到 0.328，三种子评测 0.313 / 0.344 / 0.352。
+- `ctdca_pair_dep`（12-29 至 12-30）：补齐 30 维依赖子图特征（`deps.py`）：从自然轨迹的观测文本解析事实（页面位置、可见与已选项、标题匹配、价格、是否购买），推断每步读集与写集，读取连到同事实的最近写入者，再统计决策点周围一跳、两跳依赖路径的类型计数、目标选项三态（可选 / 已选 / 不可确认）、标题与价格条件的 supported / conflict / unknown、目标写入是否被覆盖、两个候选的读取能否到达前缀写入的证据、剩余预算；不含绝对步号。第一次尝试在 step 45 验证后重建环境池时因一个 WebshopWorker SIGSEGV 崩溃（见 8.2），当时没有自动续训，约 6.5 小时后才发现；归档崩溃日志与 pair_memory 后从 step 0 重跑，驱动脚本 `~/logs/ctdca_pair_eval_then_dep_train.sh` 加了自动续训循环，`save_freq=25`。重跑 150 步无崩溃，训练验证 step 70 达到 0.688，step 150 为 0.680，三种子评测 0.594 / 0.656 / 0.539。
+
+**结果**。含依赖子图特征的运行比仅目标字段的对照高 0.26（0.596 对 0.336），且没有重现对照的末段回落。这是单次训练的对比，两次运行之间除了预测器输入还差 micro batch、vLLM util 与 save_freq，不能把全部差距归到依赖特征上。dep 运行仍比 GRPO 低约 0.10，比 GraphGPO 低 0.17–0.18。
+
+**配对指标**（dep 运行）。命中率 10–34%，配对率 7–33%；p_mean 从 step 45 的 0.50 降到后期的 0–0.15，策略几乎不再选"返回搜索"；另一分支的成功率 `other_success` 全程为 0（只有 step 114 一次为 0.2）；预测器输出均值 0.00–0.02。因此配对项几乎没有提供信息：δ ≈ m = −yc，D 项只在配对时以 1/u 放大，而配对样本中 r 分支从未成功。prompt 校验 `prompt_mismatch` 全程为 0，replay 环境与自然轨迹一致。历史库结束时对照 792 条、dep 785 条配对记录。
+
+**与设计文档的差异**（逐条对照代码）：
+
+1. 文档要求 c 为对内较常见者、0 < p ≤ 1/2；实现按规则固定 c、r（购买与选目标项为 c），不筛 p。前期 p_mean 0.5–0.83 时"稀有分支"实际是购买，此时 u = p、η = 0，自然抽到 c 不再补跑 r。校正公式的无偏性不依赖 p ≤ 1/2，但"抽查稀有分支"的预算含义与文档不同。
+2. 文档按自然根轨迹数平均损失；实现按 token 平均（等预算设置）。文档第 5 节已指出这使"局部权重不变 ⇒ 整批梯度不变"的保证失效。
+3. 文档写未命中轨迹用"回报减基线"的普通策略梯度；实现用 GRPO 组标准化优势，与其他方法一致。
+4. 文档未提 KL；实现加了 KL loss 0.01。
+5. 历史库记录缺"策略版本"和"根轨迹编号"字段，只有记录时的训练步。
+6. switch 型应保留"当前商品是否确定缺少目标规格"，`detect.py` 没有单独记录；dep 运行由依赖特征间接覆盖，对照运行没有这项信息。
+7. 事实只有（实体、属性、取值），没有显式作用范围与版本号，覆盖用写集的删除项表示；两跳路径只取写入者的第一条有写入者的读边，不枚举全部。
+8. p 在固定同一段 think 的条件下比较两个 `<action>` 命令（含结束符）的对数概率，真实解码中 think 与命令联合生成，这是同一 think 下的近似。
+
+**未解决**。配对分支"返回搜索"全程 0 成功，原因没有定位：可能是 15 步预算内返回搜索后重新搜索、进入商品、购买难以完成，也可能是策略的续跑能力不足。设计文档第 6 节的"固定决策位置、u = 1、Δ = D"自检和"无记忆 / 完整文本 / 仅目标字段 / 完整依赖图"的留出对比都没有做。两次运行都只有训练种子 0；dep 运行的三种子评测在 0.54–0.66 之间，方差大于其他方法。
+
 ## 7. 离线分析实验（不涉及训练）
 
 | 实验 | 时间 | 做什么 | 产物 | 结果 |
@@ -378,18 +426,22 @@ bash recipe/GraphGPO/eval_alfworld_qwen2.5_1.5b_graphhca.sh vllm <划分> <合�
 | 评测的 128 局有重复题目 | 128 个进程各自从完整列表里抽一局，互相不去重；种子 0 的 ID 只有 90–91 种题面，OOD 只有 56–57 种，没有覆盖全部题目 | 未改；改动方案见第 10 节 |
 | 日志里的分任务成功率 | 评测日志按步加权统计分任务成功率，与按局重算的结果对不上（例：种子 0 的 OOD 上 look_at 一项，日志给二期 0.818、一期 1.000，按局重算都是 6/6） | 分任务数字以 `val_dump_dir` 的输出按局重算为准 |
 | 往 /tmp 写脚本 | 用 Write 工具写 `/tmp/seed1_evals.sh` 时等待审批超时 | 脚本改放到 `~/logs/` 下 |
+| replay server 常驻导致 Ray OOM | 12-29 ctdca_pair 对照 step 101：阶段 2 的 16 个 WebshopReplayServer（各约 0.5 GB，JVM + 商品表）常驻，验证时重建 128 个训练环境进程，节点超过 Ray 内存阈值被杀 | 每步结束时 `release()` 杀掉全部 replay server，下一步按需重建（`ctdca_pair/replay_actor.py`）；`RAY_memory_usage_threshold=0.97` |
+| WebshopWorker 重建时 SIGSEGV | 12-29 ctdca_pair_dep 第一次运行在 step 45 验证后重建环境池时，一个 WebshopWorker 在 `__init__` 中 SIGSEGV（`PC: PyTraceBack_Here`），训练进程 exit 1、无 checkpoint。dmesg 无 OOM、Ray 无内存告警，此前所有运行没有出现过。当时没有自动续训，约 6.5 小时后才发现 | 驱动脚本 `~/logs/ctdca_pair_eval_then_dep_train.sh` 加自动续训循环（最多 6 次，`save_freq=25`，步数无进展则停），重跑 150 步未再出现。根因没有定位 |
 
 ## 9. 产物位置
 
 | 内容 | 路径 |
 |---|---|
 | 训练存档（第 50/100/150 步） | `/data/oss_bucket_0/zhq_graphgpo_runs/checkpoints/<实验名>/global_step_*` |
-| 合并后的模型 | `/data/oss_bucket_0/zhq_graphgpo_runs/merged_step_150{,_graphhca,_graphhca_webshop,_ctdca,_ctdca2}` |
+| 合并后的模型 | `/data/oss_bucket_0/zhq_graphgpo_runs/merged_step_150{,_graphhca,_graphhca_webshop,_ctdca,_ctdca2,_ctdca_pair_webshop,_ctdca_pair_dep_webshop}` |
+| 新版 CTDCA 的配对历史库（`pairs.jsonl` + `predictor.pkl`，每步覆盖快照） | `/data/oss_bucket_0/zhq_graphgpo_runs/checkpoints/ctdca_pair{,_dep}_qwen2.5_1.5b_webshop_lucene/pair_memory/`；dep 目录下的 `pair_memory_attempt1_crash45` 是 step 45 崩溃那次运行的记录 |
+| 新版 CTDCA 的串联驱动脚本（评测对照 → 续训循环 → 合并 → 三种子评测） | `~/logs/ctdca_pair_eval_then_dep_train.sh`，日志 `~/logs/ctdca_pair_eval_then_dep_train_driver.log` |
 | CTDCA 二期的记忆文件（状态成功率表 + 反事实表） | `/data/oss_bucket_0/zhq_graphgpo_runs/checkpoints/ctdca2_qwen2.5_1.5b_alfworld/ctdca_memory.pkl`（每 5 步覆盖写；同名实验目录下有这个文件时会被自动加载，重跑前要先删或改名） |
 | 基座模型 | `/data/oss_bucket_0/Qwen2.5-1.5B_INS`、`/data/oss_bucket_0/Qwen3-8B` |
-| 训练/评测日志 | `~/logs/*.log` |
+| 训练/评测日志 | `~/logs/*.log`。新版 CTDCA 两次运行的全套日志已复制到 `/data/oss_bucket_0/zhq_graphgpo_runs/train_logs/<实验名>/`：dep 目录含训练日志、崩溃那次、三种子评测、驱动脚本与日志、训练期 TaskRunner 的 Ray worker 输出（原文件名）、Hydra 配置；对照目录含 12 个日志（三段训练、各次失败的重启、三种子评测、合并）、三段训练各自的 Ray worker 输出（改名为 `ray_taskrunner_{step0-51,resume7,resume8}.out`）与 Hydra 配置（`hydra_config_<段名>/`）。其他实验的日志只在本地 |
 | 多种子评测的驱动脚本 | `~/logs/seed1_evals.sh`（第一个参数是评测种子） |
-| 评测的逐局输出 | `~/val_outputs/<实验名>/val_step0_batch0.pth`；种子 1、500 的实验名形如 `ctdca2_qwen2.5_1.5b_eval_id_seed1`，种子 0 的实验名没有 `_seed` 后缀（GraphGPO 的目录名多一层 `eval_eval_`） |
+| 评测的逐局输出 | `~/val_outputs/<实验名>/val_step0_batch0.pth`；种子 1、500 的实验名形如 `ctdca2_qwen2.5_1.5b_eval_id_seed1`，种子 0 的实验名没有 `_seed` 后缀（GraphGPO 的目录名多一层 `eval_eval_`）。2026-12-30 把全部 64 个目录（70 个文件，10.9 GB）打包备份到 `/data/oss_bucket_0/zhq_graphgpo_runs/backup/val_outputs_20261230.tar.gz`（132 MB，md5 `4bd724f1be98b8c3e773e467d34c1d99`，解压得到 `val_outputs/`）；`/data/oss_bucket_0/zhq_graphgpo_runs/eval_trajectories_json/` 下另有 18 个目录（GraphGPO、CTDCA 一/二期）的 episode 级 csv/json 摘要 |
 | TensorBoard | `~/tensorboard_log/verl_agent_alfworld/<实验名>` |
 | Hydra 运行日志 | `~/verl-agent/outputs/<日期>/` |
 | 训练数据 | `~/data/verl-agent/text/{train,test}.parquet`（16 / 128 局） |
@@ -405,4 +457,5 @@ bash recipe/GraphGPO/eval_alfworld_qwen2.5_1.5b_graphhca.sh vllm <划分> <合�
 - 评测的抽题方式没有覆盖全部题目，128 局里有重复（见 8.2）。可以改成让每个进程固定玩一道不重复的题。
 - 目标规格目前读环境的标注文件（见第 3 节、5.3）。如果要改成从任务文本解析，需要先补上可移动容器的提取，并在全部六类任务上做一致性比对。
 - 三个方法的策略熵在训练后期都上升，原因没有定位（见 5.4）。
-- WebShop 上的 CTDCA 未做。
+- WebShop 上 12-08 之后的七个方法里只有 GraphGPO 补了训练种子 1（6.1）；GraphHCA 没有补评测种子 1、500。
+- 新版 CTDCA（6.2）：配对分支"返回搜索"在 150 步里几乎从未成功，预测器输出接近 0，配对信用实际退化为"命中且失败 → 负"。继续在线训练之前要先回答"15 步预算内从商品页返回搜索能否成功"——用冻结策略对固定决策位置做独立续跑估计；设计文档第 6 节的 u = 1 自检和"无记忆 / 完整文本 / 仅目标字段 / 完整依赖图"的留出对比也还没做。实现与文档的 8 处差异见 6.2，其中 c/r 不按概率筛选一条需要在下一轮实验前决定是改代码还是改文档。

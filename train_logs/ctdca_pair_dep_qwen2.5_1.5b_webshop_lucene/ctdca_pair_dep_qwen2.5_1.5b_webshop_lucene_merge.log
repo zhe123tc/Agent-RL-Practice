@@ -1,0 +1,14 @@
+[AMP INFO][Frontend.cpp:463][1798577344:496060]Will allocate GPU resource for pid 256940
+[AMP INFO][Frontend.cpp:915][1798577349:3374]******************************************************
+[AMP INFO][Frontend.cpp:916][1798577349:3664]Start to allocate GPU resource for pid 256940, it may
+[AMP INFO][Frontend.cpp:917][1798577349:3978]take some time, please wait...
+[AMP INFO][Frontend.cpp:918][1798577349:4226]******************************************************
+[AMP INFO][Frontend.cpp:857][1798577351:504836]GPU resource obtained!
+[AMP INFO][Frontend.cpp:867][1798577351:505335]GPU device allocated is 2,3
+[AMP INFO][Frontend.cpp:875][1798577351:505617]User set CUDA_VISIBLE_DEVICES=0,1
+[AMP INFO][Frontend.cpp:907][1798577351:505913]Final allocation is 2,3
+Got device mesh tensor([0, 1], dtype=torch.int32), mesh_dim_names ('fsdp',)
+Processing model shards with 2 (2,) in total
+Loading 2 FSDP shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading 2 FSDP shards:  50%|█████     | 1/2 [00:02<00:02,  2.30s/it]Loading 2 FSDP shards: 100%|██████████| 2/2 [00:06<00:00,  3.27s/it]Loading 2 FSDP shards: 100%|██████████| 2/2 [00:06<00:00,  3.13s/it]
+Saving model to /dev/shm/ctdca_pair_dep_webshop_merged_step_150
+Saving tokenizer to /dev/shm/ctdca_pair_dep_webshop_merged_step_150
